@@ -1,0 +1,1807 @@
+<!DOCTYPE html>
+<!-- saved from url=(0071)https://ais-dev-ws47fpehuvwdp4u4fw5w6k-776632027810.asia-east1.run.app/ -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <script type="module" src="./client"></script>
+
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Google AI Studio App</title>
+  <script src="./_aistudio-iframe.js.download"></script><script src="./html2canvas-pro"></script><style>.aistudio-hover-highlight { box-shadow: inset 0 0 0 0.5px white, inset 0 0 0 1.5px rgba(128,128,128,0.6) !important; }.aistudio-active-highlight { outline: 2px solid #87a9ff !important; outline-offset: -2px !important; box-shadow: 0 0 0 0.5px rgba(0,0,0,0.3), inset 0 0 0 0.5px rgba(0,0,0,0.3) !important; border-radius: inherit !important; }.aistudio-generating-blur { filter: blur(5px) grayscale(100%) brightness(28%) !important; transition: filter 0.3s ease; }#aistudio-focus-mode-tag { position: absolute; display: none; align-items: center; gap: 4px; background: #87a9ff; border-radius: 12px; z-index: 10000; padding: 8px; color: #32302c; font-family: Inter, sans-serif; font-size: 14px; font-style: normal; font-weight: 500; line-height: 21px; pointer-events: none; }#aistudio-hover-mode-tag { position: absolute; display: none; align-items: center; gap: 4px; background: rgba(128,128,128,0.6); border-radius: 12px; z-index: 10000; padding: 8px; color: white; font-family: Inter, sans-serif; font-size: 14px; font-style: normal; font-weight: 500; line-height: 21px; pointer-events: none; }.aistudio-img-icon { display: none; vertical-align: middle; pointer-events: auto; cursor: pointer; }.aistudio-img-icon.visible { display: inline-flex; }#aistudio-focus-mode-tag .aistudio-img-icon { position: relative; width: 26px; height: 26px; background: #32302c; border-radius: 6px; margin: -4px -4px -4px 0; }#aistudio-focus-mode-tag .aistudio-img-icon::before { content: ""; position: absolute; top: 4px; left: 4px; width: 18px; height: 18px; background-color: white; -webkit-mask-image: url("https://fonts.gstatic.com/s/i/short-term/release/googlesymbols/edit_fix_auto/default/24px.svg"); -webkit-mask-size: contain; -webkit-mask-repeat: no-repeat; mask-image: url("https://fonts.gstatic.com/s/i/short-term/release/googlesymbols/edit_fix_auto/default/24px.svg"); mask-size: contain; mask-repeat: no-repeat; }#aistudio-hover-mode-tag .aistudio-img-icon { position: relative; width: 18px; height: 18px; margin-left: 4px; }#aistudio-hover-mode-tag .aistudio-img-icon::before { content: ""; position: absolute; top: 0; left: 0; width: 18px; height: 18px; background-color: white; -webkit-mask-image: url("https://fonts.gstatic.com/s/i/short-term/release/googlesymbols/edit_fix_auto/default/24px.svg"); -webkit-mask-size: contain; -webkit-mask-repeat: no-repeat; mask-image: url("https://fonts.gstatic.com/s/i/short-term/release/googlesymbols/edit_fix_auto/default/24px.svg"); mask-size: contain; mask-repeat: no-repeat; }#aistudio-focus-mode-tag .aistudio-img-icon:hover, #aistudio-hover-mode-tag .aistudio-img-icon:hover { background: #424242 !important; }#aistudio-focus-mode-tag .aistudio-img-icon:active, #aistudio-hover-mode-tag .aistudio-img-icon:active { background: #393f51 !important; }</style><style type="text/css" data-vite-dev-id="/app/applet/src/index.css">
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:wght@300;400;500;700&display=swap');
+/*! tailwindcss v4.2.4 | MIT License | https://tailwindcss.com */
+@layer properties;
+@layer theme, base, components, utilities;
+@layer theme {
+  :root, :host {
+    --font-sans: "DM Sans", sans-serif;
+    --font-serif: "Cormorant Garamond", serif;
+    --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono",
+      "Courier New", monospace;
+    --color-green-600: oklch(62.7% 0.194 149.214);
+    --color-gray-50: oklch(98.5% 0.002 247.839);
+    --color-gray-100: oklch(96.7% 0.003 264.542);
+    --color-gray-900: oklch(21% 0.034 264.665);
+    --color-white: #fff;
+    --spacing: 0.25rem;
+    --container-2xl: 42rem;
+    --container-5xl: 64rem;
+    --text-xs: 0.75rem;
+    --text-xs--line-height: calc(1 / 0.75);
+    --text-sm: 0.875rem;
+    --text-sm--line-height: calc(1.25 / 0.875);
+    --text-base: 1rem;
+    --text-base--line-height: calc(1.5 / 1);
+    --text-lg: 1.125rem;
+    --text-lg--line-height: calc(1.75 / 1.125);
+    --text-xl: 1.25rem;
+    --text-xl--line-height: calc(1.75 / 1.25);
+    --text-2xl: 1.5rem;
+    --text-2xl--line-height: calc(2 / 1.5);
+    --text-3xl: 1.875rem;
+    --text-3xl--line-height: calc(2.25 / 1.875);
+    --text-6xl: 3.75rem;
+    --text-6xl--line-height: 1;
+    --font-weight-thin: 100;
+    --font-weight-normal: 400;
+    --font-weight-medium: 500;
+    --font-weight-semibold: 600;
+    --font-weight-bold: 700;
+    --tracking-tight: -0.025em;
+    --tracking-wide: 0.025em;
+    --tracking-wider: 0.05em;
+    --tracking-widest: 0.1em;
+    --leading-tight: 1.25;
+    --leading-snug: 1.375;
+    --leading-relaxed: 1.625;
+    --leading-loose: 2;
+    --radius-sm: 0.25rem;
+    --radius-lg: 0.5rem;
+    --animate-pulse: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+    --blur-sm: 8px;
+    --default-transition-duration: 150ms;
+    --default-transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+    --default-font-family: var(--font-sans);
+    --default-mono-font-family: var(--font-mono);
+    --color-navy: #0f2a4a;
+    --color-navy-mid: #1a3c6b;
+    --color-navy-light: #234e87;
+    --color-gold: #c9a84c;
+    --color-gold-light: #e8c97a;
+    --color-gold-pale: #f8f0d8;
+    --color-off-white: #fafaf7;
+    --color-gray-mid: #b8b0a0;
+    --color-gray-text: #6b6358;
+  }
+}
+@layer base {
+  *, ::after, ::before, ::backdrop, ::file-selector-button {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    border: 0 solid;
+  }
+  html, :host {
+    line-height: 1.5;
+    -webkit-text-size-adjust: 100%;
+    tab-size: 4;
+    font-family: var(--default-font-family, ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji");
+    font-feature-settings: var(--default-font-feature-settings, normal);
+    font-variation-settings: var(--default-font-variation-settings, normal);
+    -webkit-tap-highlight-color: transparent;
+  }
+  hr {
+    height: 0;
+    color: inherit;
+    border-top-width: 1px;
+  }
+  abbr:where([title]) {
+    -webkit-text-decoration: underline dotted;
+    text-decoration: underline dotted;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    font-size: inherit;
+    font-weight: inherit;
+  }
+  a {
+    color: inherit;
+    -webkit-text-decoration: inherit;
+    text-decoration: inherit;
+  }
+  b, strong {
+    font-weight: bolder;
+  }
+  code, kbd, samp, pre {
+    font-family: var(--default-mono-font-family, ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace);
+    font-feature-settings: var(--default-mono-font-feature-settings, normal);
+    font-variation-settings: var(--default-mono-font-variation-settings, normal);
+    font-size: 1em;
+  }
+  small {
+    font-size: 80%;
+  }
+  sub, sup {
+    font-size: 75%;
+    line-height: 0;
+    position: relative;
+    vertical-align: baseline;
+  }
+  sub {
+    bottom: -0.25em;
+  }
+  sup {
+    top: -0.5em;
+  }
+  table {
+    text-indent: 0;
+    border-color: inherit;
+    border-collapse: collapse;
+  }
+  :-moz-focusring {
+    outline: auto;
+  }
+  progress {
+    vertical-align: baseline;
+  }
+  summary {
+    display: list-item;
+  }
+  ol, ul, menu {
+    list-style: none;
+  }
+  img, svg, video, canvas, audio, iframe, embed, object {
+    display: block;
+    vertical-align: middle;
+  }
+  img, video {
+    max-width: 100%;
+    height: auto;
+  }
+  button, input, select, optgroup, textarea, ::file-selector-button {
+    font: inherit;
+    font-feature-settings: inherit;
+    font-variation-settings: inherit;
+    letter-spacing: inherit;
+    color: inherit;
+    border-radius: 0;
+    background-color: transparent;
+    opacity: 1;
+  }
+  :where(select:is([multiple], [size])) optgroup {
+    font-weight: bolder;
+  }
+  :where(select:is([multiple], [size])) optgroup option {
+    padding-inline-start: 20px;
+  }
+  ::file-selector-button {
+    margin-inline-end: 4px;
+  }
+  ::placeholder {
+    opacity: 1;
+  }
+  @supports (not (-webkit-appearance: -apple-pay-button))  or (contain-intrinsic-size: 1px) {
+    ::placeholder {
+      color: currentcolor;
+      @supports (color: color-mix(in lab, red, red)) {
+        color: color-mix(in oklab, currentcolor 50%, transparent);
+      }
+    }
+  }
+  textarea {
+    resize: vertical;
+  }
+  ::-webkit-search-decoration {
+    -webkit-appearance: none;
+  }
+  ::-webkit-date-and-time-value {
+    min-height: 1lh;
+    text-align: inherit;
+  }
+  ::-webkit-datetime-edit {
+    display: inline-flex;
+  }
+  ::-webkit-datetime-edit-fields-wrapper {
+    padding: 0;
+  }
+  ::-webkit-datetime-edit, ::-webkit-datetime-edit-year-field, ::-webkit-datetime-edit-month-field, ::-webkit-datetime-edit-day-field, ::-webkit-datetime-edit-hour-field, ::-webkit-datetime-edit-minute-field, ::-webkit-datetime-edit-second-field, ::-webkit-datetime-edit-millisecond-field, ::-webkit-datetime-edit-meridiem-field {
+    padding-block: 0;
+  }
+  ::-webkit-calendar-picker-indicator {
+    line-height: 1;
+  }
+  :-moz-ui-invalid {
+    box-shadow: none;
+  }
+  button, input:where([type="button"], [type="reset"], [type="submit"]), ::file-selector-button {
+    appearance: button;
+  }
+  ::-webkit-inner-spin-button, ::-webkit-outer-spin-button {
+    height: auto;
+  }
+  [hidden]:where(:not([hidden="until-found"])) {
+    display: none !important;
+  }
+}
+@layer utilities {
+  .pointer-events-none {
+    pointer-events: none;
+  }
+  .absolute {
+    position: absolute;
+  }
+  .fixed {
+    position: fixed;
+  }
+  .relative {
+    position: relative;
+  }
+  .inset-0 {
+    inset: calc(var(--spacing) * 0);
+  }
+  .inset-x-0 {
+    inset-inline: calc(var(--spacing) * 0);
+  }
+  .-top-4 {
+    top: calc(var(--spacing) * -4);
+  }
+  .top-0 {
+    top: calc(var(--spacing) * 0);
+  }
+  .top-1\/2 {
+    top: calc(1 / 2 * 100%);
+  }
+  .top-12 {
+    top: calc(var(--spacing) * 12);
+  }
+  .top-\[70px\] {
+    top: 70px;
+  }
+  .-right-5 {
+    right: calc(var(--spacing) * -5);
+  }
+  .-right-8 {
+    right: calc(var(--spacing) * -8);
+  }
+  .-right-16 {
+    right: calc(var(--spacing) * -16);
+  }
+  .right-0 {
+    right: calc(var(--spacing) * 0);
+  }
+  .right-16 {
+    right: calc(var(--spacing) * 16);
+  }
+  .-bottom-5 {
+    bottom: calc(var(--spacing) * -5);
+  }
+  .-bottom-8 {
+    bottom: calc(var(--spacing) * -8);
+  }
+  .bottom-0 {
+    bottom: calc(var(--spacing) * 0);
+  }
+  .-left-4 {
+    left: calc(var(--spacing) * -4);
+  }
+  .left-0 {
+    left: calc(var(--spacing) * 0);
+  }
+  .left-1\/2 {
+    left: calc(1 / 2 * 100%);
+  }
+  .-z-10 {
+    z-index: calc(10 * -1);
+  }
+  .z-10 {
+    z-index: 10;
+  }
+  .z-50 {
+    z-index: 50;
+  }
+  .mx-auto {
+    margin-inline: auto;
+  }
+  .mt-0\.5 {
+    margin-top: calc(var(--spacing) * 0.5);
+  }
+  .mt-1 {
+    margin-top: calc(var(--spacing) * 1);
+  }
+  .mt-2 {
+    margin-top: calc(var(--spacing) * 2);
+  }
+  .mt-6 {
+    margin-top: calc(var(--spacing) * 6);
+  }
+  .mt-12 {
+    margin-top: calc(var(--spacing) * 12);
+  }
+  .mt-16 {
+    margin-top: calc(var(--spacing) * 16);
+  }
+  .mt-\[70px\] {
+    margin-top: 70px;
+  }
+  .mr-2 {
+    margin-right: calc(var(--spacing) * 2);
+  }
+  .mb-1 {
+    margin-bottom: calc(var(--spacing) * 1);
+  }
+  .mb-2 {
+    margin-bottom: calc(var(--spacing) * 2);
+  }
+  .mb-3 {
+    margin-bottom: calc(var(--spacing) * 3);
+  }
+  .mb-4 {
+    margin-bottom: calc(var(--spacing) * 4);
+  }
+  .mb-5 {
+    margin-bottom: calc(var(--spacing) * 5);
+  }
+  .mb-6 {
+    margin-bottom: calc(var(--spacing) * 6);
+  }
+  .mb-7 {
+    margin-bottom: calc(var(--spacing) * 7);
+  }
+  .mb-8 {
+    margin-bottom: calc(var(--spacing) * 8);
+  }
+  .mb-9 {
+    margin-bottom: calc(var(--spacing) * 9);
+  }
+  .mb-10 {
+    margin-bottom: calc(var(--spacing) * 10);
+  }
+  .mb-12 {
+    margin-bottom: calc(var(--spacing) * 12);
+  }
+  .mb-14 {
+    margin-bottom: calc(var(--spacing) * 14);
+  }
+  .mb-16 {
+    margin-bottom: calc(var(--spacing) * 16);
+  }
+  .block {
+    display: block;
+  }
+  .flex {
+    display: flex;
+  }
+  .grid {
+    display: grid;
+  }
+  .hidden {
+    display: none;
+  }
+  .inline-block {
+    display: inline-block;
+  }
+  .inline-flex {
+    display: inline-flex;
+  }
+  .aspect-\[4\/3\] {
+    aspect-ratio: 4/3;
+  }
+  .aspect-square {
+    aspect-ratio: 1 / 1;
+  }
+  .h-0\.5 {
+    height: calc(var(--spacing) * 0.5);
+  }
+  .h-1\.5 {
+    height: calc(var(--spacing) * 1.5);
+  }
+  .h-3 {
+    height: calc(var(--spacing) * 3);
+  }
+  .h-8 {
+    height: calc(var(--spacing) * 8);
+  }
+  .h-10 {
+    height: calc(var(--spacing) * 10);
+  }
+  .h-11 {
+    height: calc(var(--spacing) * 11);
+  }
+  .h-12 {
+    height: calc(var(--spacing) * 12);
+  }
+  .h-16 {
+    height: calc(var(--spacing) * 16);
+  }
+  .h-24 {
+    height: calc(var(--spacing) * 24);
+  }
+  .h-32 {
+    height: calc(var(--spacing) * 32);
+  }
+  .h-48 {
+    height: calc(var(--spacing) * 48);
+  }
+  .h-\[70px\] {
+    height: 70px;
+  }
+  .h-\[240px\] {
+    height: 240px;
+  }
+  .h-\[300px\] {
+    height: 300px;
+  }
+  .h-\[500px\] {
+    height: 500px;
+  }
+  .h-fit {
+    height: fit-content;
+  }
+  .h-px {
+    height: 1px;
+  }
+  .min-h-\[90vh\] {
+    min-height: 90vh;
+  }
+  .min-h-screen {
+    min-height: 100vh;
+  }
+  .w-1\.5 {
+    width: calc(var(--spacing) * 1.5);
+  }
+  .w-3 {
+    width: calc(var(--spacing) * 3);
+  }
+  .w-7 {
+    width: calc(var(--spacing) * 7);
+  }
+  .w-8 {
+    width: calc(var(--spacing) * 8);
+  }
+  .w-10 {
+    width: calc(var(--spacing) * 10);
+  }
+  .w-11 {
+    width: calc(var(--spacing) * 11);
+  }
+  .w-12 {
+    width: calc(var(--spacing) * 12);
+  }
+  .w-16 {
+    width: calc(var(--spacing) * 16);
+  }
+  .w-24 {
+    width: calc(var(--spacing) * 24);
+  }
+  .w-32 {
+    width: calc(var(--spacing) * 32);
+  }
+  .w-\[300px\] {
+    width: 300px;
+  }
+  .w-\[500px\] {
+    width: 500px;
+  }
+  .w-full {
+    width: 100%;
+  }
+  .max-w-2xl {
+    max-width: var(--container-2xl);
+  }
+  .max-w-5xl {
+    max-width: var(--container-5xl);
+  }
+  .max-w-\[520px\] {
+    max-width: 520px;
+  }
+  .max-w-\[800px\] {
+    max-width: 800px;
+  }
+  .shrink-0 {
+    flex-shrink: 0;
+  }
+  .-translate-x-1\/2 {
+    --tw-translate-x: calc(calc(1 / 2 * 100%) * -1);
+    translate: var(--tw-translate-x) var(--tw-translate-y);
+  }
+  .-translate-y-1\/2 {
+    --tw-translate-y: calc(calc(1 / 2 * 100%) * -1);
+    translate: var(--tw-translate-x) var(--tw-translate-y);
+  }
+  .translate-y-full {
+    --tw-translate-y: 100%;
+    translate: var(--tw-translate-x) var(--tw-translate-y);
+  }
+  .-rotate-45 {
+    rotate: calc(45deg * -1);
+  }
+  .rotate-45 {
+    rotate: 45deg;
+  }
+  .transform {
+    transform: var(--tw-rotate-x,) var(--tw-rotate-y,) var(--tw-rotate-z,) var(--tw-skew-x,) var(--tw-skew-y,);
+  }
+  .animate-pulse {
+    animation: var(--animate-pulse);
+  }
+  .cursor-pointer {
+    cursor: pointer;
+  }
+  .resize-none {
+    resize: none;
+  }
+  .list-none {
+    list-style-type: none;
+  }
+  .grid-cols-2 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .flex-col {
+    flex-direction: column;
+  }
+  .flex-wrap {
+    flex-wrap: wrap;
+  }
+  .items-center {
+    align-items: center;
+  }
+  .items-start {
+    align-items: flex-start;
+  }
+  .justify-between {
+    justify-content: space-between;
+  }
+  .justify-center {
+    justify-content: center;
+  }
+  .gap-0 {
+    gap: calc(var(--spacing) * 0);
+  }
+  .gap-0\.5 {
+    gap: calc(var(--spacing) * 0.5);
+  }
+  .gap-2 {
+    gap: calc(var(--spacing) * 2);
+  }
+  .gap-2\.5 {
+    gap: calc(var(--spacing) * 2.5);
+  }
+  .gap-3 {
+    gap: calc(var(--spacing) * 3);
+  }
+  .gap-3\.5 {
+    gap: calc(var(--spacing) * 3.5);
+  }
+  .gap-4 {
+    gap: calc(var(--spacing) * 4);
+  }
+  .gap-5 {
+    gap: calc(var(--spacing) * 5);
+  }
+  .gap-6 {
+    gap: calc(var(--spacing) * 6);
+  }
+  .gap-7 {
+    gap: calc(var(--spacing) * 7);
+  }
+  .gap-8 {
+    gap: calc(var(--spacing) * 8);
+  }
+  .gap-10 {
+    gap: calc(var(--spacing) * 10);
+  }
+  .gap-12 {
+    gap: calc(var(--spacing) * 12);
+  }
+  .gap-16 {
+    gap: calc(var(--spacing) * 16);
+  }
+  .gap-20 {
+    gap: calc(var(--spacing) * 20);
+  }
+  .space-y-1\.5 {
+    :where(& > :not(:last-child)) {
+      --tw-space-y-reverse: 0;
+      margin-block-start: calc(calc(var(--spacing) * 1.5) * var(--tw-space-y-reverse));
+      margin-block-end: calc(calc(var(--spacing) * 1.5) * calc(1 - var(--tw-space-y-reverse)));
+    }
+  }
+  .space-y-3 {
+    :where(& > :not(:last-child)) {
+      --tw-space-y-reverse: 0;
+      margin-block-start: calc(calc(var(--spacing) * 3) * var(--tw-space-y-reverse));
+      margin-block-end: calc(calc(var(--spacing) * 3) * calc(1 - var(--tw-space-y-reverse)));
+    }
+  }
+  .space-y-4 {
+    :where(& > :not(:last-child)) {
+      --tw-space-y-reverse: 0;
+      margin-block-start: calc(calc(var(--spacing) * 4) * var(--tw-space-y-reverse));
+      margin-block-end: calc(calc(var(--spacing) * 4) * calc(1 - var(--tw-space-y-reverse)));
+    }
+  }
+  .space-y-6 {
+    :where(& > :not(:last-child)) {
+      --tw-space-y-reverse: 0;
+      margin-block-start: calc(calc(var(--spacing) * 6) * var(--tw-space-y-reverse));
+      margin-block-end: calc(calc(var(--spacing) * 6) * calc(1 - var(--tw-space-y-reverse)));
+    }
+  }
+  .space-y-8 {
+    :where(& > :not(:last-child)) {
+      --tw-space-y-reverse: 0;
+      margin-block-start: calc(calc(var(--spacing) * 8) * var(--tw-space-y-reverse));
+      margin-block-end: calc(calc(var(--spacing) * 8) * calc(1 - var(--tw-space-y-reverse)));
+    }
+  }
+  .space-y-10 {
+    :where(& > :not(:last-child)) {
+      --tw-space-y-reverse: 0;
+      margin-block-start: calc(calc(var(--spacing) * 10) * var(--tw-space-y-reverse));
+      margin-block-end: calc(calc(var(--spacing) * 10) * calc(1 - var(--tw-space-y-reverse)));
+    }
+  }
+  .self-start {
+    align-self: flex-start;
+  }
+  .overflow-hidden {
+    overflow: hidden;
+  }
+  .overflow-x-auto {
+    overflow-x: auto;
+  }
+  .rounded {
+    border-radius: 0.25rem;
+  }
+  .rounded-\[3px\] {
+    border-radius: 3px;
+  }
+  .rounded-full {
+    border-radius: calc(infinity * 1px);
+  }
+  .rounded-lg {
+    border-radius: var(--radius-lg);
+  }
+  .rounded-sm {
+    border-radius: var(--radius-sm);
+  }
+  .rounded-bl-none {
+    border-bottom-left-radius: 0;
+  }
+  .border {
+    border-style: var(--tw-border-style);
+    border-width: 1px;
+  }
+  .border-2 {
+    border-style: var(--tw-border-style);
+    border-width: 2px;
+  }
+  .border-\[20px\] {
+    border-style: var(--tw-border-style);
+    border-width: 20px;
+  }
+  .border-\[80px\] {
+    border-style: var(--tw-border-style);
+    border-width: 80px;
+  }
+  .border-t {
+    border-top-style: var(--tw-border-style);
+    border-top-width: 1px;
+  }
+  .border-t-2 {
+    border-top-style: var(--tw-border-style);
+    border-top-width: 2px;
+  }
+  .border-b {
+    border-bottom-style: var(--tw-border-style);
+    border-bottom-width: 1px;
+  }
+  .border-b-2 {
+    border-bottom-style: var(--tw-border-style);
+    border-bottom-width: 2px;
+  }
+  .border-l-2 {
+    border-left-style: var(--tw-border-style);
+    border-left-width: 2px;
+  }
+  .border-l-\[3px\] {
+    border-left-style: var(--tw-border-style);
+    border-left-width: 3px;
+  }
+  .border-gold {
+    border-color: var(--color-gold);
+  }
+  .border-gold-pale {
+    border-color: var(--color-gold-pale);
+  }
+  .border-gold\/10 {
+    border-color: color-mix(in srgb, #c9a84c 10%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      border-color: color-mix(in oklab, var(--color-gold) 10%, transparent);
+    }
+  }
+  .border-gold\/15 {
+    border-color: color-mix(in srgb, #c9a84c 15%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      border-color: color-mix(in oklab, var(--color-gold) 15%, transparent);
+    }
+  }
+  .border-gold\/20 {
+    border-color: color-mix(in srgb, #c9a84c 20%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      border-color: color-mix(in oklab, var(--color-gold) 20%, transparent);
+    }
+  }
+  .border-gold\/30 {
+    border-color: color-mix(in srgb, #c9a84c 30%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      border-color: color-mix(in oklab, var(--color-gold) 30%, transparent);
+    }
+  }
+  .border-gold\/40 {
+    border-color: color-mix(in srgb, #c9a84c 40%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      border-color: color-mix(in oklab, var(--color-gold) 40%, transparent);
+    }
+  }
+  .border-gray-50 {
+    border-color: var(--color-gray-50);
+  }
+  .border-gray-100 {
+    border-color: var(--color-gray-100);
+  }
+  .border-navy {
+    border-color: var(--color-navy);
+  }
+  .border-white\/5 {
+    border-color: color-mix(in srgb, #fff 5%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      border-color: color-mix(in oklab, var(--color-white) 5%, transparent);
+    }
+  }
+  .border-white\/10 {
+    border-color: color-mix(in srgb, #fff 10%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      border-color: color-mix(in oklab, var(--color-white) 10%, transparent);
+    }
+  }
+  .border-white\/20 {
+    border-color: color-mix(in srgb, #fff 20%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      border-color: color-mix(in oklab, var(--color-white) 20%, transparent);
+    }
+  }
+  .border-white\/40 {
+    border-color: color-mix(in srgb, #fff 40%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      border-color: color-mix(in oklab, var(--color-white) 40%, transparent);
+    }
+  }
+  .border-l-gold {
+    border-left-color: var(--color-gold);
+  }
+  .bg-\[\#060e1a\] {
+    background-color: #060e1a;
+  }
+  .bg-gold {
+    background-color: var(--color-gold);
+  }
+  .bg-gold-light {
+    background-color: var(--color-gold-light);
+  }
+  .bg-gold-pale {
+    background-color: var(--color-gold-pale);
+  }
+  .bg-gold\/15 {
+    background-color: color-mix(in srgb, #c9a84c 15%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      background-color: color-mix(in oklab, var(--color-gold) 15%, transparent);
+    }
+  }
+  .bg-gold\/20 {
+    background-color: color-mix(in srgb, #c9a84c 20%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      background-color: color-mix(in oklab, var(--color-gold) 20%, transparent);
+    }
+  }
+  .bg-gold\/25 {
+    background-color: color-mix(in srgb, #c9a84c 25%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      background-color: color-mix(in oklab, var(--color-gold) 25%, transparent);
+    }
+  }
+  .bg-green-600 {
+    background-color: var(--color-green-600);
+  }
+  .bg-navy {
+    background-color: var(--color-navy);
+  }
+  .bg-navy-mid\/10 {
+    background-color: color-mix(in srgb, #1a3c6b 10%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      background-color: color-mix(in oklab, var(--color-navy-mid) 10%, transparent);
+    }
+  }
+  .bg-off-white {
+    background-color: var(--color-off-white);
+  }
+  .bg-white {
+    background-color: var(--color-white);
+  }
+  .bg-white\/5 {
+    background-color: color-mix(in srgb, #fff 5%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      background-color: color-mix(in oklab, var(--color-white) 5%, transparent);
+    }
+  }
+  .bg-white\/10 {
+    background-color: color-mix(in srgb, #fff 10%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      background-color: color-mix(in oklab, var(--color-white) 10%, transparent);
+    }
+  }
+  .bg-gradient-to-br {
+    --tw-gradient-position: to bottom right in oklab;
+    background-image: linear-gradient(var(--tw-gradient-stops));
+  }
+  .bg-gradient-to-t {
+    --tw-gradient-position: to top in oklab;
+    background-image: linear-gradient(var(--tw-gradient-stops));
+  }
+  .bg-\[radial-gradient\(ellipse_60\%_80\%_at_70\%_40\%\,rgba\(26\,60\,107\,0\.6\)_0\%\,transparent_70\%\)\,linear-gradient\(135deg\,\#0a1d35_0\%\,\#0f2a4a_50\%\,\#1a3c6b_100\%\)\] {
+    background-image: radial-gradient(ellipse 60% 80% at 70% 40%,rgba(26,60,107,0.6) 0%,transparent 70%),linear-gradient(135deg,#0a1d35 0%,#0f2a4a 50%,#1a3c6b 100%);
+  }
+  .from-navy {
+    --tw-gradient-from: var(--color-navy);
+    --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position));
+  }
+  .from-navy\/90 {
+    --tw-gradient-from: color-mix(in srgb, #0f2a4a 90%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      --tw-gradient-from: color-mix(in oklab, var(--color-navy) 90%, transparent);
+    }
+    --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position));
+  }
+  .to-navy-light {
+    --tw-gradient-to: var(--color-navy-light);
+    --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position));
+  }
+  .to-navy-mid {
+    --tw-gradient-to: var(--color-navy-mid);
+    --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position));
+  }
+  .to-transparent {
+    --tw-gradient-to: transparent;
+    --tw-gradient-stops: var(--tw-gradient-via-stops, var(--tw-gradient-position), var(--tw-gradient-from) var(--tw-gradient-from-position), var(--tw-gradient-to) var(--tw-gradient-to-position));
+  }
+  .p-1 {
+    padding: calc(var(--spacing) * 1);
+  }
+  .p-4 {
+    padding: calc(var(--spacing) * 4);
+  }
+  .p-5 {
+    padding: calc(var(--spacing) * 5);
+  }
+  .p-7 {
+    padding: calc(var(--spacing) * 7);
+  }
+  .p-8 {
+    padding: calc(var(--spacing) * 8);
+  }
+  .p-10 {
+    padding: calc(var(--spacing) * 10);
+  }
+  .px-3 {
+    padding-inline: calc(var(--spacing) * 3);
+  }
+  .px-4 {
+    padding-inline: calc(var(--spacing) * 4);
+  }
+  .px-5 {
+    padding-inline: calc(var(--spacing) * 5);
+  }
+  .px-8 {
+    padding-inline: calc(var(--spacing) * 8);
+  }
+  .px-\[5\%\] {
+    padding-inline: 5%;
+  }
+  .py-1 {
+    padding-block: calc(var(--spacing) * 1);
+  }
+  .py-1\.5 {
+    padding-block: calc(var(--spacing) * 1.5);
+  }
+  .py-2 {
+    padding-block: calc(var(--spacing) * 2);
+  }
+  .py-2\.5 {
+    padding-block: calc(var(--spacing) * 2.5);
+  }
+  .py-3 {
+    padding-block: calc(var(--spacing) * 3);
+  }
+  .py-3\.5 {
+    padding-block: calc(var(--spacing) * 3.5);
+  }
+  .py-4 {
+    padding-block: calc(var(--spacing) * 4);
+  }
+  .py-16 {
+    padding-block: calc(var(--spacing) * 16);
+  }
+  .py-24 {
+    padding-block: calc(var(--spacing) * 24);
+  }
+  .pt-4 {
+    padding-top: calc(var(--spacing) * 4);
+  }
+  .pt-8 {
+    padding-top: calc(var(--spacing) * 8);
+  }
+  .pt-16 {
+    padding-top: calc(var(--spacing) * 16);
+  }
+  .pb-2 {
+    padding-bottom: calc(var(--spacing) * 2);
+  }
+  .pb-3\.5 {
+    padding-bottom: calc(var(--spacing) * 3.5);
+  }
+  .pb-7 {
+    padding-bottom: calc(var(--spacing) * 7);
+  }
+  .pb-8 {
+    padding-bottom: calc(var(--spacing) * 8);
+  }
+  .pl-3\.5 {
+    padding-left: calc(var(--spacing) * 3.5);
+  }
+  .text-center {
+    text-align: center;
+  }
+  .text-left {
+    text-align: left;
+  }
+  .font-serif {
+    font-family: var(--font-serif);
+  }
+  .text-2xl {
+    font-size: var(--text-2xl);
+    line-height: var(--tw-leading, var(--text-2xl--line-height));
+  }
+  .text-3xl {
+    font-size: var(--text-3xl);
+    line-height: var(--tw-leading, var(--text-3xl--line-height));
+  }
+  .text-6xl {
+    font-size: var(--text-6xl);
+    line-height: var(--tw-leading, var(--text-6xl--line-height));
+  }
+  .text-base {
+    font-size: var(--text-base);
+    line-height: var(--tw-leading, var(--text-base--line-height));
+  }
+  .text-lg {
+    font-size: var(--text-lg);
+    line-height: var(--tw-leading, var(--text-lg--line-height));
+  }
+  .text-sm {
+    font-size: var(--text-sm);
+    line-height: var(--tw-leading, var(--text-sm--line-height));
+  }
+  .text-xl {
+    font-size: var(--text-xl);
+    line-height: var(--tw-leading, var(--text-xl--line-height));
+  }
+  .text-xs {
+    font-size: var(--text-xs);
+    line-height: var(--tw-leading, var(--text-xs--line-height));
+  }
+  .text-\[10px\] {
+    font-size: 10px;
+  }
+  .text-\[11px\] {
+    font-size: 11px;
+  }
+  .text-\[12\.5px\] {
+    font-size: 12.5px;
+  }
+  .text-\[12px\] {
+    font-size: 12px;
+  }
+  .text-\[13\.5px\] {
+    font-size: 13.5px;
+  }
+  .text-\[13px\] {
+    font-size: 13px;
+  }
+  .text-\[14px\] {
+    font-size: 14px;
+  }
+  .text-\[15px\] {
+    font-size: 15px;
+  }
+  .text-\[17px\] {
+    font-size: 17px;
+  }
+  .text-\[clamp\(30px\,4vw\,48px\)\] {
+    font-size: clamp(30px, 4vw, 48px);
+  }
+  .text-\[clamp\(40px\,6vw\,72px\)\] {
+    font-size: clamp(40px, 6vw, 72px);
+  }
+  .leading-\[1\.1\] {
+    --tw-leading: 1.1;
+    line-height: 1.1;
+  }
+  .leading-\[1\.15\] {
+    --tw-leading: 1.15;
+    line-height: 1.15;
+  }
+  .leading-loose {
+    --tw-leading: var(--leading-loose);
+    line-height: var(--leading-loose);
+  }
+  .leading-none {
+    --tw-leading: 1;
+    line-height: 1;
+  }
+  .leading-relaxed {
+    --tw-leading: var(--leading-relaxed);
+    line-height: var(--leading-relaxed);
+  }
+  .leading-snug {
+    --tw-leading: var(--leading-snug);
+    line-height: var(--leading-snug);
+  }
+  .leading-tight {
+    --tw-leading: var(--leading-tight);
+    line-height: var(--leading-tight);
+  }
+  .font-bold {
+    --tw-font-weight: var(--font-weight-bold);
+    font-weight: var(--font-weight-bold);
+  }
+  .font-medium {
+    --tw-font-weight: var(--font-weight-medium);
+    font-weight: var(--font-weight-medium);
+  }
+  .font-normal {
+    --tw-font-weight: var(--font-weight-normal);
+    font-weight: var(--font-weight-normal);
+  }
+  .font-semibold {
+    --tw-font-weight: var(--font-weight-semibold);
+    font-weight: var(--font-weight-semibold);
+  }
+  .font-thin {
+    --tw-font-weight: var(--font-weight-thin);
+    font-weight: var(--font-weight-thin);
+  }
+  .tracking-\[0\.15em\] {
+    --tw-tracking: 0.15em;
+    letter-spacing: 0.15em;
+  }
+  .tracking-tight {
+    --tw-tracking: var(--tracking-tight);
+    letter-spacing: var(--tracking-tight);
+  }
+  .tracking-wide {
+    --tw-tracking: var(--tracking-wide);
+    letter-spacing: var(--tracking-wide);
+  }
+  .tracking-wider {
+    --tw-tracking: var(--tracking-wider);
+    letter-spacing: var(--tracking-wider);
+  }
+  .tracking-widest {
+    --tw-tracking: var(--tracking-widest);
+    letter-spacing: var(--tracking-widest);
+  }
+  .text-gold {
+    color: var(--color-gold);
+  }
+  .text-gold-light {
+    color: var(--color-gold-light);
+  }
+  .text-gray-mid {
+    color: var(--color-gray-mid);
+  }
+  .text-gray-text {
+    color: var(--color-gray-text);
+  }
+  .text-navy {
+    color: var(--color-navy);
+  }
+  .text-navy-mid {
+    color: var(--color-navy-mid);
+  }
+  .text-white {
+    color: var(--color-white);
+  }
+  .text-white\/10 {
+    color: color-mix(in srgb, #fff 10%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      color: color-mix(in oklab, var(--color-white) 10%, transparent);
+    }
+  }
+  .text-white\/30 {
+    color: color-mix(in srgb, #fff 30%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      color: color-mix(in oklab, var(--color-white) 30%, transparent);
+    }
+  }
+  .text-white\/45 {
+    color: color-mix(in srgb, #fff 45%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      color: color-mix(in oklab, var(--color-white) 45%, transparent);
+    }
+  }
+  .text-white\/50 {
+    color: color-mix(in srgb, #fff 50%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      color: color-mix(in oklab, var(--color-white) 50%, transparent);
+    }
+  }
+  .text-white\/55 {
+    color: color-mix(in srgb, #fff 55%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      color: color-mix(in oklab, var(--color-white) 55%, transparent);
+    }
+  }
+  .text-white\/60 {
+    color: color-mix(in srgb, #fff 60%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      color: color-mix(in oklab, var(--color-white) 60%, transparent);
+    }
+  }
+  .text-white\/65 {
+    color: color-mix(in srgb, #fff 65%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      color: color-mix(in oklab, var(--color-white) 65%, transparent);
+    }
+  }
+  .text-white\/80 {
+    color: color-mix(in srgb, #fff 80%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      color: color-mix(in oklab, var(--color-white) 80%, transparent);
+    }
+  }
+  .text-white\/90 {
+    color: color-mix(in srgb, #fff 90%, transparent);
+    @supports (color: color-mix(in lab, red, red)) {
+      color: color-mix(in oklab, var(--color-white) 90%, transparent);
+    }
+  }
+  .capitalize {
+    text-transform: capitalize;
+  }
+  .uppercase {
+    text-transform: uppercase;
+  }
+  .no-underline {
+    text-decoration-line: none;
+  }
+  .antialiased {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  .opacity-5 {
+    opacity: 5%;
+  }
+  .opacity-50 {
+    opacity: 50%;
+  }
+  .opacity-100 {
+    opacity: 100%;
+  }
+  .shadow-2xl {
+    --tw-shadow: 0 25px 50px -12px var(--tw-shadow-color, rgb(0 0 0 / 0.25));
+    box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
+  }
+  .shadow-lg {
+    --tw-shadow: 0 10px 15px -3px var(--tw-shadow-color, rgb(0 0 0 / 0.1)), 0 4px 6px -4px var(--tw-shadow-color, rgb(0 0 0 / 0.1));
+    box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
+  }
+  .shadow-sm {
+    --tw-shadow: 0 1px 3px 0 var(--tw-shadow-color, rgb(0 0 0 / 0.1)), 0 1px 2px -1px var(--tw-shadow-color, rgb(0 0 0 / 0.1));
+    box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
+  }
+  .shadow-xl {
+    --tw-shadow: 0 20px 25px -5px var(--tw-shadow-color, rgb(0 0 0 / 0.1)), 0 8px 10px -6px var(--tw-shadow-color, rgb(0 0 0 / 0.1));
+    box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
+  }
+  .backdrop-blur-sm {
+    --tw-backdrop-blur: blur(var(--blur-sm));
+    -webkit-backdrop-filter: var(--tw-backdrop-blur,) var(--tw-backdrop-brightness,) var(--tw-backdrop-contrast,) var(--tw-backdrop-grayscale,) var(--tw-backdrop-hue-rotate,) var(--tw-backdrop-invert,) var(--tw-backdrop-opacity,) var(--tw-backdrop-saturate,) var(--tw-backdrop-sepia,);
+    backdrop-filter: var(--tw-backdrop-blur,) var(--tw-backdrop-brightness,) var(--tw-backdrop-contrast,) var(--tw-backdrop-grayscale,) var(--tw-backdrop-hue-rotate,) var(--tw-backdrop-invert,) var(--tw-backdrop-opacity,) var(--tw-backdrop-saturate,) var(--tw-backdrop-sepia,);
+  }
+  .transition {
+    transition-property: color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to, opacity, box-shadow, transform, translate, scale, rotate, filter, -webkit-backdrop-filter, backdrop-filter, display, content-visibility, overlay, pointer-events;
+    transition-timing-function: var(--tw-ease, var(--default-transition-timing-function));
+    transition-duration: var(--tw-duration, var(--default-transition-duration));
+  }
+  .transition-all {
+    transition-property: all;
+    transition-timing-function: var(--tw-ease, var(--default-transition-timing-function));
+    transition-duration: var(--tw-duration, var(--default-transition-duration));
+  }
+  .transition-colors {
+    transition-property: color, background-color, border-color, outline-color, text-decoration-color, fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to;
+    transition-timing-function: var(--tw-ease, var(--default-transition-timing-function));
+    transition-duration: var(--tw-duration, var(--default-transition-duration));
+  }
+  .transition-transform {
+    transition-property: transform, translate, scale, rotate;
+    transition-timing-function: var(--tw-ease, var(--default-transition-timing-function));
+    transition-duration: var(--tw-duration, var(--default-transition-duration));
+  }
+  .duration-300 {
+    --tw-duration: 300ms;
+    transition-duration: 300ms;
+  }
+  .outline-none {
+    --tw-outline-style: none;
+    outline-style: none;
+  }
+  .group-hover\:translate-y-0 {
+    &:is(:where(.group):hover *) {
+      @media (hover: hover) {
+        --tw-translate-y: calc(var(--spacing) * 0);
+        translate: var(--tw-translate-x) var(--tw-translate-y);
+      }
+    }
+  }
+  .group-hover\:scale-110 {
+    &:is(:where(.group):hover *) {
+      @media (hover: hover) {
+        --tw-scale-x: 110%;
+        --tw-scale-y: 110%;
+        --tw-scale-z: 110%;
+        scale: var(--tw-scale-x) var(--tw-scale-y);
+      }
+    }
+  }
+  .group-hover\:scale-150 {
+    &:is(:where(.group):hover *) {
+      @media (hover: hover) {
+        --tw-scale-x: 150%;
+        --tw-scale-y: 150%;
+        --tw-scale-z: 150%;
+        scale: var(--tw-scale-x) var(--tw-scale-y);
+      }
+    }
+  }
+  .group-hover\:text-gold {
+    &:is(:where(.group):hover *) {
+      @media (hover: hover) {
+        color: var(--color-gold);
+      }
+    }
+  }
+  .placeholder\:text-white\/30 {
+    &::placeholder {
+      color: color-mix(in srgb, #fff 30%, transparent);
+      @supports (color: color-mix(in lab, red, red)) {
+        color: color-mix(in oklab, var(--color-white) 30%, transparent);
+      }
+    }
+  }
+  .before\:h-0\.5 {
+    &::before {
+      content: var(--tw-content);
+      height: calc(var(--spacing) * 0.5);
+    }
+  }
+  .before\:w-7 {
+    &::before {
+      content: var(--tw-content);
+      width: calc(var(--spacing) * 7);
+    }
+  }
+  .before\:bg-gold {
+    &::before {
+      content: var(--tw-content);
+      background-color: var(--color-gold);
+    }
+  }
+  .before\:content-\[\'\'\] {
+    &::before {
+      --tw-content: '';
+      content: var(--tw-content);
+    }
+  }
+  .last\:border-0 {
+    &:last-child {
+      border-style: var(--tw-border-style);
+      border-width: 0px;
+    }
+  }
+  .last\:pb-0 {
+    &:last-child {
+      padding-bottom: calc(var(--spacing) * 0);
+    }
+  }
+  .hover\:-translate-y-0\.5 {
+    &:hover {
+      @media (hover: hover) {
+        --tw-translate-y: calc(var(--spacing) * -0.5);
+        translate: var(--tw-translate-x) var(--tw-translate-y);
+      }
+    }
+  }
+  .hover\:-translate-y-1 {
+    &:hover {
+      @media (hover: hover) {
+        --tw-translate-y: calc(var(--spacing) * -1);
+        translate: var(--tw-translate-x) var(--tw-translate-y);
+      }
+    }
+  }
+  .hover\:gap-3 {
+    &:hover {
+      @media (hover: hover) {
+        gap: calc(var(--spacing) * 3);
+      }
+    }
+  }
+  .hover\:border-gold {
+    &:hover {
+      @media (hover: hover) {
+        border-color: var(--color-gold);
+      }
+    }
+  }
+  .hover\:border-gold\/40 {
+    &:hover {
+      @media (hover: hover) {
+        border-color: color-mix(in srgb, #c9a84c 40%, transparent);
+        @supports (color: color-mix(in lab, red, red)) {
+          border-color: color-mix(in oklab, var(--color-gold) 40%, transparent);
+        }
+      }
+    }
+  }
+  .hover\:border-navy {
+    &:hover {
+      @media (hover: hover) {
+        border-color: var(--color-navy);
+      }
+    }
+  }
+  .hover\:bg-gold-light {
+    &:hover {
+      @media (hover: hover) {
+        background-color: var(--color-gold-light);
+      }
+    }
+  }
+  .hover\:bg-gold\/10 {
+    &:hover {
+      @media (hover: hover) {
+        background-color: color-mix(in srgb, #c9a84c 10%, transparent);
+        @supports (color: color-mix(in lab, red, red)) {
+          background-color: color-mix(in oklab, var(--color-gold) 10%, transparent);
+        }
+      }
+    }
+  }
+  .hover\:bg-navy-light {
+    &:hover {
+      @media (hover: hover) {
+        background-color: var(--color-navy-light);
+      }
+    }
+  }
+  .hover\:text-gold {
+    &:hover {
+      @media (hover: hover) {
+        color: var(--color-gold);
+      }
+    }
+  }
+  .hover\:text-gold-light {
+    &:hover {
+      @media (hover: hover) {
+        color: var(--color-gold-light);
+      }
+    }
+  }
+  .hover\:underline {
+    &:hover {
+      @media (hover: hover) {
+        text-decoration-line: underline;
+      }
+    }
+  }
+  .hover\:shadow-2xl {
+    &:hover {
+      @media (hover: hover) {
+        --tw-shadow: 0 25px 50px -12px var(--tw-shadow-color, rgb(0 0 0 / 0.25));
+        box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
+      }
+    }
+  }
+  .hover\:shadow-xl {
+    &:hover {
+      @media (hover: hover) {
+        --tw-shadow: 0 20px 25px -5px var(--tw-shadow-color, rgb(0 0 0 / 0.1)), 0 8px 10px -6px var(--tw-shadow-color, rgb(0 0 0 / 0.1));
+        box-shadow: var(--tw-inset-shadow), var(--tw-inset-ring-shadow), var(--tw-ring-offset-shadow), var(--tw-ring-shadow), var(--tw-shadow);
+      }
+    }
+  }
+  .focus\:border-gold {
+    &:focus {
+      border-color: var(--color-gold);
+    }
+  }
+  .focus\:border-navy-mid {
+    &:focus {
+      border-color: var(--color-navy-mid);
+    }
+  }
+  .sm\:grid-cols-2 {
+    @media (width >= 40rem) {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+  .sm\:flex-row {
+    @media (width >= 40rem) {
+      flex-direction: row;
+    }
+  }
+  .sm\:text-lg {
+    @media (width >= 40rem) {
+      font-size: var(--text-lg);
+      line-height: var(--tw-leading, var(--text-lg--line-height));
+    }
+  }
+  .md\:flex {
+    @media (width >= 48rem) {
+      display: flex;
+    }
+  }
+  .md\:hidden {
+    @media (width >= 48rem) {
+      display: none;
+    }
+  }
+  .md\:grid-cols-2 {
+    @media (width >= 48rem) {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+  .md\:grid-cols-4 {
+    @media (width >= 48rem) {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+  }
+  .lg\:col-span-2 {
+    @media (width >= 64rem) {
+      grid-column: span 2 / span 2;
+    }
+  }
+  .lg\:block {
+    @media (width >= 64rem) {
+      display: block;
+    }
+  }
+  .lg\:grid-cols-2 {
+    @media (width >= 64rem) {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+  .lg\:grid-cols-3 {
+    @media (width >= 64rem) {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+  }
+  .lg\:grid-cols-4 {
+    @media (width >= 64rem) {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+  }
+}
+@layer base {
+  body {
+    background-color: var(--color-off-white);
+    font-family: var(--font-sans);
+    color: var(--color-gray-900);
+  }
+  h1, h2, h3, h4 {
+    font-family: var(--font-serif);
+  }
+}
+@property --tw-translate-x {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0;
+}
+@property --tw-translate-y {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0;
+}
+@property --tw-translate-z {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0;
+}
+@property --tw-rotate-x {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-rotate-y {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-rotate-z {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-skew-x {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-skew-y {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-space-y-reverse {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0;
+}
+@property --tw-border-style {
+  syntax: "*";
+  inherits: false;
+  initial-value: solid;
+}
+@property --tw-gradient-position {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-gradient-from {
+  syntax: "<color>";
+  inherits: false;
+  initial-value: #0000;
+}
+@property --tw-gradient-via {
+  syntax: "<color>";
+  inherits: false;
+  initial-value: #0000;
+}
+@property --tw-gradient-to {
+  syntax: "<color>";
+  inherits: false;
+  initial-value: #0000;
+}
+@property --tw-gradient-stops {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-gradient-via-stops {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-gradient-from-position {
+  syntax: "<length-percentage>";
+  inherits: false;
+  initial-value: 0%;
+}
+@property --tw-gradient-via-position {
+  syntax: "<length-percentage>";
+  inherits: false;
+  initial-value: 50%;
+}
+@property --tw-gradient-to-position {
+  syntax: "<length-percentage>";
+  inherits: false;
+  initial-value: 100%;
+}
+@property --tw-leading {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-font-weight {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-tracking {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-shadow {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0 0 #0000;
+}
+@property --tw-shadow-color {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-shadow-alpha {
+  syntax: "<percentage>";
+  inherits: false;
+  initial-value: 100%;
+}
+@property --tw-inset-shadow {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0 0 #0000;
+}
+@property --tw-inset-shadow-color {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-inset-shadow-alpha {
+  syntax: "<percentage>";
+  inherits: false;
+  initial-value: 100%;
+}
+@property --tw-ring-color {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-ring-shadow {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0 0 #0000;
+}
+@property --tw-inset-ring-color {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-inset-ring-shadow {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0 0 #0000;
+}
+@property --tw-ring-inset {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-ring-offset-width {
+  syntax: "<length>";
+  inherits: false;
+  initial-value: 0px;
+}
+@property --tw-ring-offset-color {
+  syntax: "*";
+  inherits: false;
+  initial-value: #fff;
+}
+@property --tw-ring-offset-shadow {
+  syntax: "*";
+  inherits: false;
+  initial-value: 0 0 #0000;
+}
+@property --tw-backdrop-blur {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-backdrop-brightness {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-backdrop-contrast {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-backdrop-grayscale {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-backdrop-hue-rotate {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-backdrop-invert {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-backdrop-opacity {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-backdrop-saturate {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-backdrop-sepia {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-duration {
+  syntax: "*";
+  inherits: false;
+}
+@property --tw-scale-x {
+  syntax: "*";
+  inherits: false;
+  initial-value: 1;
+}
+@property --tw-scale-y {
+  syntax: "*";
+  inherits: false;
+  initial-value: 1;
+}
+@property --tw-scale-z {
+  syntax: "*";
+  inherits: false;
+  initial-value: 1;
+}
+@property --tw-content {
+  syntax: "*";
+  initial-value: "";
+  inherits: false;
+}
+@keyframes pulse {
+  50% {
+    opacity: 0.5;
+  }
+}
+@layer properties {
+  @supports ((-webkit-hyphens: none) and (not (margin-trim: inline))) or ((-moz-orient: inline) and (not (color:rgb(from red r g b)))) {
+    *, ::before, ::after, ::backdrop {
+      --tw-translate-x: 0;
+      --tw-translate-y: 0;
+      --tw-translate-z: 0;
+      --tw-rotate-x: initial;
+      --tw-rotate-y: initial;
+      --tw-rotate-z: initial;
+      --tw-skew-x: initial;
+      --tw-skew-y: initial;
+      --tw-space-y-reverse: 0;
+      --tw-border-style: solid;
+      --tw-gradient-position: initial;
+      --tw-gradient-from: #0000;
+      --tw-gradient-via: #0000;
+      --tw-gradient-to: #0000;
+      --tw-gradient-stops: initial;
+      --tw-gradient-via-stops: initial;
+      --tw-gradient-from-position: 0%;
+      --tw-gradient-via-position: 50%;
+      --tw-gradient-to-position: 100%;
+      --tw-leading: initial;
+      --tw-font-weight: initial;
+      --tw-tracking: initial;
+      --tw-shadow: 0 0 #0000;
+      --tw-shadow-color: initial;
+      --tw-shadow-alpha: 100%;
+      --tw-inset-shadow: 0 0 #0000;
+      --tw-inset-shadow-color: initial;
+      --tw-inset-shadow-alpha: 100%;
+      --tw-ring-color: initial;
+      --tw-ring-shadow: 0 0 #0000;
+      --tw-inset-ring-color: initial;
+      --tw-inset-ring-shadow: 0 0 #0000;
+      --tw-ring-inset: initial;
+      --tw-ring-offset-width: 0px;
+      --tw-ring-offset-color: #fff;
+      --tw-ring-offset-shadow: 0 0 #0000;
+      --tw-backdrop-blur: initial;
+      --tw-backdrop-brightness: initial;
+      --tw-backdrop-contrast: initial;
+      --tw-backdrop-grayscale: initial;
+      --tw-backdrop-hue-rotate: initial;
+      --tw-backdrop-invert: initial;
+      --tw-backdrop-opacity: initial;
+      --tw-backdrop-saturate: initial;
+      --tw-backdrop-sepia: initial;
+      --tw-duration: initial;
+      --tw-scale-x: 1;
+      --tw-scale-y: 1;
+      --tw-scale-z: 1;
+      --tw-content: "";
+    }
+  }
+}
+</style></head>
+  <body>
+    <div id="root"><div class="min-h-screen text-navy antialiased"><nav class="fixed top-0 left-0 right-0 z-50 bg-navy border-b-2 border-gold h-[70px] flex items-center justify-between px-[5%]"><a href="https://ais-dev-ws47fpehuvwdp4u4fw5w6k-776632027810.asia-east1.run.app/#home" class="flex items-center gap-3.5 no-underline"><div class="w-11 h-11 rounded-full bg-gold flex items-center justify-center font-serif text-lg font-bold text-navy shrink-0">BJ</div><div class="text-white"><div class="font-serif text-base font-semibold leading-tight tracking-tight sm:text-lg">Bardibas Janta Multiple Campus</div><div class="text-[11px] text-gold-light tracking-widest uppercase">Affiliated to Tribhuvan University</div></div></a><ul class="hidden md:flex items-center gap-7 list-none"><li><a href="https://ais-dev-ws47fpehuvwdp4u4fw5w6k-776632027810.asia-east1.run.app/#about" class="text-white/80 no-underline text-[13.5px] font-normal tracking-wide hover:text-gold-light transition-colors">About</a></li><li><a href="https://ais-dev-ws47fpehuvwdp4u4fw5w6k-776632027810.asia-east1.run.app/#programs" class="text-white/80 no-underline text-[13.5px] font-normal tracking-wide hover:text-gold-light transition-colors">Programs</a></li><li><a href="https://ais-dev-ws47fpehuvwdp4u4fw5w6k-776632027810.asia-east1.run.app/#admissions" class="text-white/80 no-underline text-[13.5px] font-normal tracking-wide hover:text-gold-light transition-colors">Admissions</a></li><li><a href="https://ais-dev-ws47fpehuvwdp4u4fw5w6k-776632027810.asia-east1.run.app/#faculty" class="text-white/80 no-underline text-[13.5px] font-normal tracking-wide hover:text-gold-light transition-colors">Faculty</a></li><li><a href="https://ais-dev-ws47fpehuvwdp4u4fw5w6k-776632027810.asia-east1.run.app/#news" class="text-white/80 no-underline text-[13.5px] font-normal tracking-wide hover:text-gold-light transition-colors">News</a></li><li><a href="https://ais-dev-ws47fpehuvwdp4u4fw5w6k-776632027810.asia-east1.run.app/#contact" class="text-white/80 no-underline text-[13.5px] font-normal tracking-wide hover:text-gold-light transition-colors">Contact</a></li><li><a href="https://ais-dev-ws47fpehuvwdp4u4fw5w6k-776632027810.asia-east1.run.app/#portal" class="bg-gold text-navy px-5 py-2 rounded-[3px] text-[13.5px] font-medium hover:bg-gold-light transition-colors no-underline">Student Portal</a></li></ul><button class="md:hidden p-1 text-white" aria-label="Toggle menu"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-menu" aria-hidden="true"><path d="M4 5h16"></path><path d="M4 12h16"></path><path d="M4 19h16"></path></svg></button></nav><section id="home" class="relative mt-[70px] min-h-[90vh] bg-navy flex items-center overflow-hidden"><div class="absolute inset-0 bg-[radial-gradient(ellipse_60%_80%_at_70%_40%,rgba(26,60,107,0.6)_0%,transparent_70%),linear-gradient(135deg,#0a1d35_0%,#0f2a4a_50%,#1a3c6b_100%)]"></div><div class="absolute inset-0 opacity-5 pointer-events-none" style="background-image: repeating-linear-gradient(45deg, var(--color-gold) 0, var(--color-gold) 1px, transparent 0, transparent 50%); background-size: 30px 30px;"></div><div class="absolute -right-16 top-1/2 -translate-y-1/2 w-[500px] h-[500px] border-[80px] border-gold/10 rounded-full hidden lg:block"></div><div class="absolute right-16 top-1/2 -translate-y-1/2 w-[300px] h-[300px] border-2 border-gold/20 rounded-full hidden lg:block"></div><div class="relative z-10 px-[5%] py-16 max-w-[800px]"><div class="inline-flex items-center gap-2 bg-gold/15 border border-gold/40 text-gold-light px-4 py-1.5 rounded-sm text-xs tracking-widest uppercase mb-7" style="opacity: 1; transform: none;"><div class="w-3 h-3 rounded-full bg-gold-light animate-pulse"></div>Bardibas-14, Mahottari, Madhesh Pradesh</div><h1 class="font-serif text-[clamp(40px,6vw,72px)] text-white leading-[1.1] mb-3" style="opacity: 1; transform: none;">Bardibas Janta<br><span class="text-gold">Multiple Campus</span></h1><p class="text-white/65 text-lg mb-9 leading-relaxed max-w-[520px] font-thin" style="opacity: 1; transform: none;">Empowering generations through quality education in Arts, Management, and Education — rooted in our community, reaching for excellence.</p><div class="flex gap-4 flex-wrap mb-14" style="opacity: 1; transform: none;"><a href="https://ais-dev-ws47fpehuvwdp4u4fw5w6k-776632027810.asia-east1.run.app/#admissions" class="bg-gold text-navy px-8 py-3.5 rounded-sm text-sm font-medium tracking-wide hover:bg-gold-light transition-all transform hover:-translate-y-0.5">Apply Now</a><a href="https://ais-dev-ws47fpehuvwdp4u4fw5w6k-776632027810.asia-east1.run.app/#programs" class="border-1.5 border-white/40 text-white px-8 py-3.5 rounded-sm text-sm font-normal tracking-wide hover:border-gold hover:bg-gold/10 transition-all">Explore Programs</a></div><div class="flex gap-10 flex-wrap" style="opacity: 1; transform: none;"><div class="border-l-2 border-gold pl-3.5"><div class="font-serif text-3xl text-gold font-bold leading-none">2064</div><div class="text-[11px] text-white/50 tracking-widest mt-1 uppercase">Est. B.S.</div></div><div class="border-l-2 border-gold pl-3.5"><div class="font-serif text-3xl text-gold font-bold leading-none">3</div><div class="text-[11px] text-white/50 tracking-widest mt-1 uppercase">Faculties</div></div><div class="border-l-2 border-gold pl-3.5"><div class="font-serif text-3xl text-gold font-bold leading-none">T.U.</div><div class="text-[11px] text-white/50 tracking-widest mt-1 uppercase">Affiliated</div></div></div></div></section><section id="about" class="py-24 px-[5%] bg-white"><div class="grid md:grid-cols-2 gap-20 items-center"><div style="opacity: 1; transform: none;"><div class="flex items-center gap-2.5 text-gold text-[11px] font-medium tracking-[0.15em] uppercase mb-2 before:content-[&#39;&#39;] before:w-7 before:h-0.5 before:bg-gold">Who we are</div><h2 class="text-[clamp(30px,4vw,48px)] font-serif text-navy leading-[1.15] mb-4">Shaping Futures in<br>Mahottari District</h2><p class="text-gray-text font-thin leading-loose mb-6">Bardibas Janta Multiple Campus is a public institution of higher education established to serve the educational needs of the Mahottari district community. Affiliated with Tribhuvan University, we offer bachelor-level programs across three major faculties.</p><p class="text-gray-text font-thin leading-loose mb-8">Our campus is committed to creating an inclusive learning environment where students from all backgrounds can pursue their academic ambitions and contribute meaningfully to Nepal's development.</p><div class="grid grid-cols-2 gap-4"><div class="p-4 border border-gray-100 rounded-sm border-l-[3px] border-l-gold"><h4 class="text-sm font-semibold text-navy mb-1">Our Mission</h4><p class="text-[13px] text-gray-text leading-snug">Provide accessible, quality education to all students in the region.</p></div><div class="p-4 border border-gray-100 rounded-sm border-l-[3px] border-l-gold"><h4 class="text-sm font-semibold text-navy mb-1">Our Vision</h4><p class="text-[13px] text-gray-text leading-snug">To be a model public college recognized for academic excellence.</p></div><div class="p-4 border border-gray-100 rounded-sm border-l-[3px] border-l-gold"><h4 class="text-sm font-semibold text-navy mb-1">Integrity</h4><p class="text-[13px] text-gray-text leading-snug">Upholding ethical standards in academics and administration.</p></div><div class="p-4 border border-gray-100 rounded-sm border-l-[3px] border-l-gold"><h4 class="text-sm font-semibold text-navy mb-1">Community</h4><p class="text-[13px] text-gray-text leading-snug">Rooted in and serving the needs of Mahottari's people.</p></div></div></div><div class="relative" style="opacity: 1; transform: none;"><div class="w-full aspect-[4/3] bg-gradient-to-br from-navy to-navy-light rounded-sm flex items-center justify-center overflow-hidden relative shadow-2xl"><svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-school text-white/10" aria-hidden="true"><path d="M14 21v-3a2 2 0 0 0-4 0v3"></path><path d="M18 5v16"></path><path d="m4 6 7.106-3.79a2 2 0 0 1 1.788 0L20 6"></path><path d="m6 11-3.52 2.147a1 1 0 0 0-.48.854V19a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-5a1 1 0 0 0-.48-.853L18 11"></path><path d="M6 5v16"></path><circle cx="12" cy="9" r="2"></circle></svg></div><div class="absolute -bottom-5 -right-5 w-32 h-32 bg-gold-pale border-2 border-gold rounded-sm -z-10 hidden lg:block"></div><div class="absolute -top-4 -left-4 bg-gold text-navy p-4 rounded-sm text-center shadow-lg"><span class="block font-serif text-3xl font-bold leading-none">2064</span><span class="block text-[10px] tracking-widest uppercase mt-0.5">Est. B.S.</span></div></div></div></section><section id="programs" class="py-24 px-[5%] bg-off-white"><div class="text-center mb-16 max-w-2xl mx-auto" style="opacity: 1; transform: none;"><div class="flex items-center justify-center gap-2.5 text-gold text-[11px] font-medium tracking-[0.15em] uppercase mb-2"><div class="w-7 h-0.5 bg-gold"></div> Academic programs <div class="w-7 h-0.5 bg-gold"></div></div><h2 class="text-[clamp(30px,4vw,48px)] font-serif text-navy mb-4">Three Faculties, Any Goal</h2><p class="text-gray-text font-thin">Choose from our three bachelor-level faculties, each designed to prepare you for professional and academic success.</p></div><div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6"><div class="bg-white border border-gray-100 rounded-lg overflow-hidden group hover:-translate-y-1 hover:shadow-2xl transition-all duration-300" style="opacity: 1; transform: none;"><div class="p-8 pb-7 bg-gradient-to-br from-navy to-navy-mid relative overflow-hidden text-white"><div class="w-12 h-12 bg-gold/20 rounded flex items-center justify-center mb-4 text-gold group-hover:scale-110 transition-transform"><svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-book" aria-hidden="true"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H19a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H6.5a1 1 0 0 1 0-5H20"></path></svg></div><h3 class="text-2xl font-serif">Faculty of Arts</h3><p class="text-[13px] text-white/60 font-thin mt-1">Humanities &amp; Social Science</p><div class="absolute -bottom-8 -right-8 w-24 h-24 rounded-full border-[20px] border-gold/15"></div></div><div class="p-7"><ul class="space-y-4"><li class="flex items-center gap-3 text-sm text-gray-text font-thin border-b border-gray-50 pb-2 last:border-0 last:pb-0"><div class="w-1.5 h-1.5 rounded-full bg-gold"></div>Nepali Literature</li><li class="flex items-center gap-3 text-sm text-gray-text font-thin border-b border-gray-50 pb-2 last:border-0 last:pb-0"><div class="w-1.5 h-1.5 rounded-full bg-gold"></div>English Literature</li><li class="flex items-center gap-3 text-sm text-gray-text font-thin border-b border-gray-50 pb-2 last:border-0 last:pb-0"><div class="w-1.5 h-1.5 rounded-full bg-gold"></div>Sociology</li><li class="flex items-center gap-3 text-sm text-gray-text font-thin border-b border-gray-50 pb-2 last:border-0 last:pb-0"><div class="w-1.5 h-1.5 rounded-full bg-gold"></div>Political Science</li><li class="flex items-center gap-3 text-sm text-gray-text font-thin border-b border-gray-50 pb-2 last:border-0 last:pb-0"><div class="w-1.5 h-1.5 rounded-full bg-gold"></div>History</li><li class="flex items-center gap-3 text-sm text-gray-text font-thin border-b border-gray-50 pb-2 last:border-0 last:pb-0"><div class="w-1.5 h-1.5 rounded-full bg-gold"></div>Rural Development</li></ul><a href="https://ais-dev-ws47fpehuvwdp4u4fw5w6k-776632027810.asia-east1.run.app/#admissions" class="inline-flex items-center gap-2 mt-6 text-navy-mid text-[13px] font-semibold hover:gap-3 transition-all duration-300">View admissions <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></a></div></div><div class="bg-white border border-gray-100 rounded-lg overflow-hidden group hover:-translate-y-1 hover:shadow-2xl transition-all duration-300" style="opacity: 1; transform: none;"><div class="p-8 pb-7 bg-gradient-to-br from-navy to-navy-mid relative overflow-hidden text-white"><div class="w-12 h-12 bg-gold/20 rounded flex items-center justify-center mb-4 text-gold group-hover:scale-110 transition-transform"><svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-layout-dashboard" aria-hidden="true"><rect width="7" height="9" x="3" y="3" rx="1"></rect><rect width="7" height="5" x="14" y="3" rx="1"></rect><rect width="7" height="9" x="14" y="12" rx="1"></rect><rect width="7" height="5" x="3" y="16" rx="1"></rect></svg></div><h3 class="text-2xl font-serif">Faculty of Management</h3><p class="text-[13px] text-white/60 font-thin mt-1">Business &amp; Administration</p><div class="absolute -bottom-8 -right-8 w-24 h-24 rounded-full border-[20px] border-gold/15"></div></div><div class="p-7"><ul class="space-y-4"><li class="flex items-center gap-3 text-sm text-gray-text font-thin border-b border-gray-50 pb-2 last:border-0 last:pb-0"><div class="w-1.5 h-1.5 rounded-full bg-gold"></div>Business Studies (BBS)</li><li class="flex items-center gap-3 text-sm text-gray-text font-thin border-b border-gray-50 pb-2 last:border-0 last:pb-0"><div class="w-1.5 h-1.5 rounded-full bg-gold"></div>Accounting &amp; Finance</li><li class="flex items-center gap-3 text-sm text-gray-text font-thin border-b border-gray-50 pb-2 last:border-0 last:pb-0"><div class="w-1.5 h-1.5 rounded-full bg-gold"></div>Business Administration</li><li class="flex items-center gap-3 text-sm text-gray-text font-thin border-b border-gray-50 pb-2 last:border-0 last:pb-0"><div class="w-1.5 h-1.5 rounded-full bg-gold"></div>Economics</li><li class="flex items-center gap-3 text-sm text-gray-text font-thin border-b border-gray-50 pb-2 last:border-0 last:pb-0"><div class="w-1.5 h-1.5 rounded-full bg-gold"></div>Statistics</li><li class="flex items-center gap-3 text-sm text-gray-text font-thin border-b border-gray-50 pb-2 last:border-0 last:pb-0"><div class="w-1.5 h-1.5 rounded-full bg-gold"></div>Computer Application</li></ul><a href="https://ais-dev-ws47fpehuvwdp4u4fw5w6k-776632027810.asia-east1.run.app/#admissions" class="inline-flex items-center gap-2 mt-6 text-navy-mid text-[13px] font-semibold hover:gap-3 transition-all duration-300">View admissions <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></a></div></div><div class="bg-white border border-gray-100 rounded-lg overflow-hidden group hover:-translate-y-1 hover:shadow-2xl transition-all duration-300" style="opacity: 1; transform: none;"><div class="p-8 pb-7 bg-gradient-to-br from-navy to-navy-mid relative overflow-hidden text-white"><div class="w-12 h-12 bg-gold/20 rounded flex items-center justify-center mb-4 text-gold group-hover:scale-110 transition-transform"><svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-graduation-cap" aria-hidden="true"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"></path><path d="M22 10v6"></path><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"></path></svg></div><h3 class="text-2xl font-serif">Faculty of Education</h3><p class="text-[13px] text-white/60 font-thin mt-1">Pedagogy &amp; Training</p><div class="absolute -bottom-8 -right-8 w-24 h-24 rounded-full border-[20px] border-gold/15"></div></div><div class="p-7"><ul class="space-y-4"><li class="flex items-center gap-3 text-sm text-gray-text font-thin border-b border-gray-50 pb-2 last:border-0 last:pb-0"><div class="w-1.5 h-1.5 rounded-full bg-gold"></div>Bachelor of Education (B.Ed.)</li><li class="flex items-center gap-3 text-sm text-gray-text font-thin border-b border-gray-50 pb-2 last:border-0 last:pb-0"><div class="w-1.5 h-1.5 rounded-full bg-gold"></div>English Education</li><li class="flex items-center gap-3 text-sm text-gray-text font-thin border-b border-gray-50 pb-2 last:border-0 last:pb-0"><div class="w-1.5 h-1.5 rounded-full bg-gold"></div>Nepali Education</li><li class="flex items-center gap-3 text-sm text-gray-text font-thin border-b border-gray-50 pb-2 last:border-0 last:pb-0"><div class="w-1.5 h-1.5 rounded-full bg-gold"></div>Mathematics Education</li><li class="flex items-center gap-3 text-sm text-gray-text font-thin border-b border-gray-50 pb-2 last:border-0 last:pb-0"><div class="w-1.5 h-1.5 rounded-full bg-gold"></div>Social Studies</li><li class="flex items-center gap-3 text-sm text-gray-text font-thin border-b border-gray-50 pb-2 last:border-0 last:pb-0"><div class="w-1.5 h-1.5 rounded-full bg-gold"></div>Health &amp; Physical</li></ul><a href="https://ais-dev-ws47fpehuvwdp4u4fw5w6k-776632027810.asia-east1.run.app/#admissions" class="inline-flex items-center gap-2 mt-6 text-navy-mid text-[13px] font-semibold hover:gap-3 transition-all duration-300">View admissions <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-right" aria-hidden="true"><path d="m9 18 6-6-6-6"></path></svg></a></div></div></div></section><section id="admissions" class="py-24 px-[5%] bg-navy text-white"><div class="max-w-2xl" style="opacity: 1; transform: none;"><div class="flex items-center gap-2.5 text-gold text-[11px] font-medium tracking-[0.15em] uppercase mb-2 before:content-[&#39;&#39;] before:w-7 before:h-0.5 before:bg-gold">Join us</div><h2 class="text-[clamp(30px,4vw,48px)] font-serif mb-4">Admissions Process</h2><p class="text-white/60 font-thin">Follow these four simple steps to begin your academic journey at Bardibas Janta Multiple Campus.</p></div><div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-0.5 mt-16 relative"><div class="absolute top-12 left-0 right-0 h-px bg-gold/25 hidden lg:block"></div><div class="bg-white/5 border border-gold/15 p-7 relative z-10"><div class="w-12 h-12 rounded-full bg-gold text-navy flex items-center justify-center font-serif text-xl font-bold mb-5 shadow-lg">1</div><h4 class="text-gold-light text-lg mb-2 font-serif">Check Eligibility</h4><p class="text-white/55 text-sm font-thin leading-relaxed">Complete your +2 / Intermediate level or equivalent. Minimum 35% aggregate required for most programs.</p></div><div class="bg-white/5 border border-gold/15 p-7 relative z-10"><div class="w-12 h-12 rounded-full bg-gold text-navy flex items-center justify-center font-serif text-xl font-bold mb-5 shadow-lg">2</div><h4 class="text-gold-light text-lg mb-2 font-serif">Collect Form</h4><p class="text-white/55 text-sm font-thin leading-relaxed">Obtain the admission form from the campus administrative office or download from our digital portal.</p></div><div class="bg-white/5 border border-gold/15 p-7 relative z-10"><div class="w-12 h-12 rounded-full bg-gold text-navy flex items-center justify-center font-serif text-xl font-bold mb-5 shadow-lg">3</div><h4 class="text-gold-light text-lg mb-2 font-serif">Submit Documents</h4><p class="text-white/55 text-sm font-thin leading-relaxed">Submit your filled form with all required documents and pay the registration fee at the campus office.</p></div><div class="bg-white/5 border border-gold/15 p-7 relative z-10"><div class="w-12 h-12 rounded-full bg-gold text-navy flex items-center justify-center font-serif text-xl font-bold mb-5 shadow-lg">4</div><h4 class="text-gold-light text-lg mb-2 font-serif">Get Enrolled</h4><p class="text-white/55 text-sm font-thin leading-relaxed">Confirm admission after verification, receive your student ID, and begin your academic sessions.</p></div></div><div class="grid md:grid-cols-2 gap-8 mt-12"><div class="bg-white/5 border border-gold/20 p-8 rounded-sm" style="opacity: 1; transform: none;"><h4 class="text-gold text-lg mb-4 border-b border-gold/20 pb-2 font-serif">Required Documents</h4><ul class="space-y-4"><li class="flex gap-3 text-sm text-white/65 font-thin"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-check text-gold shrink-0 mt-0.5" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="m9 12 2 2 4-4"></path></svg>+2 / PCL level certificate and mark sheets</li><li class="flex gap-3 text-sm text-white/65 font-thin"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-check text-gold shrink-0 mt-0.5" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="m9 12 2 2 4-4"></path></svg>SLC / SEE certificate and mark sheets</li><li class="flex gap-3 text-sm text-white/65 font-thin"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-check text-gold shrink-0 mt-0.5" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="m9 12 2 2 4-4"></path></svg>Character certificate (previous institution)</li><li class="flex gap-3 text-sm text-white/65 font-thin"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-check text-gold shrink-0 mt-0.5" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="m9 12 2 2 4-4"></path></svg>Migration certificate (if applicable)</li><li class="flex gap-3 text-sm text-white/65 font-thin"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-check text-gold shrink-0 mt-0.5" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="m9 12 2 2 4-4"></path></svg>Citizenship or Birth Certificate</li><li class="flex gap-3 text-sm text-white/65 font-thin"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-check text-gold shrink-0 mt-0.5" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="m9 12 2 2 4-4"></path></svg>4 recent passport-size photographs</li></ul></div><div class="bg-white/5 border border-gold/20 p-8 rounded-sm" style="opacity: 1; transform: none;"><h4 class="text-gold text-lg mb-4 border-b border-gold/20 pb-2 font-serif">Important Info</h4><ul class="space-y-4"><li class="flex gap-3 text-sm text-white/65 font-thin"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-info text-gold shrink-0 mt-0.5" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M12 16v-4"></path><path d="M12 8h.01"></path></svg>Admission opens annually after board results</li><li class="flex gap-3 text-sm text-white/65 font-thin"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-info text-gold shrink-0 mt-0.5" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M12 16v-4"></path><path d="M12 8h.01"></path></svg>Limited seats available — first-come basis</li><li class="flex gap-3 text-sm text-white/65 font-thin"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-info text-gold shrink-0 mt-0.5" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M12 16v-4"></path><path d="M12 8h.01"></path></svg>Scholarships for meritorious &amp; disadvantaged students</li><li class="flex gap-3 text-sm text-white/65 font-thin"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-info text-gold shrink-0 mt-0.5" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M12 16v-4"></path><path d="M12 8h.01"></path></svg>Contact: 044-550636 for fee structure</li><li class="flex gap-3 text-sm text-white/65 font-thin"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-info text-gold shrink-0 mt-0.5" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M12 16v-4"></path><path d="M12 8h.01"></path></svg>Inquiries: bjmc2064@gmail.com</li></ul></div></div></section><section id="faculty" class="py-24 px-[5%] bg-white"><div class="mb-12" style="opacity: 1; transform: none;"><div class="flex items-center gap-2.5 text-gold text-[11px] font-medium tracking-[0.15em] uppercase mb-2 before:content-[&#39;&#39;] before:w-7 before:h-0.5 before:bg-gold">Our team</div><h2 class="text-[clamp(30px,4vw,48px)] font-serif text-navy mb-4">Faculty &amp; Staff</h2><p class="text-gray-text font-thin">Experienced educators committed to your academic growth and development.</p></div><div class="grid grid-cols-2 md:grid-cols-4 gap-6"><div class="text-center p-8 border border-gray-100 rounded hover:border-gold hover:shadow-xl transition-all" style="opacity: 1; transform: none;"><div class="w-16 h-16 rounded-full bg-gradient-to-br from-navy to-navy-light mx-auto mb-4 flex items-center justify-center font-serif text-xl text-gold border-2 border-gold-pale">RK</div><h4 class="text-[17px] text-navy mb-1">Ram Kumar Sharma</h4><div class="text-[12px] text-gold tracking-wider uppercase mb-1">Campus Chief</div><div class="text-[13px] text-gray-text font-thin">Administration</div></div><div class="text-center p-8 border border-gray-100 rounded hover:border-gold hover:shadow-xl transition-all" style="opacity: 1; transform: none;"><div class="w-16 h-16 rounded-full bg-gradient-to-br from-navy to-navy-light mx-auto mb-4 flex items-center justify-center font-serif text-xl text-gold border-2 border-gold-pale">SP</div><h4 class="text-[17px] text-navy mb-1">Sunita Poudel</h4><div class="text-[12px] text-gold tracking-wider uppercase mb-1">HOD</div><div class="text-[13px] text-gray-text font-thin">Faculty of Arts</div></div><div class="text-center p-8 border border-gray-100 rounded hover:border-gold hover:shadow-xl transition-all" style="opacity: 1; transform: none;"><div class="w-16 h-16 rounded-full bg-gradient-to-br from-navy to-navy-light mx-auto mb-4 flex items-center justify-center font-serif text-xl text-gold border-2 border-gold-pale">BT</div><h4 class="text-[17px] text-navy mb-1">Birendra Thapa</h4><div class="text-[12px] text-gold tracking-wider uppercase mb-1">HOD</div><div class="text-[13px] text-gray-text font-thin">Faculty of Management</div></div><div class="text-center p-8 border border-gray-100 rounded hover:border-gold hover:shadow-xl transition-all" style="opacity: 1; transform: none;"><div class="w-16 h-16 rounded-full bg-gradient-to-br from-navy to-navy-light mx-auto mb-4 flex items-center justify-center font-serif text-xl text-gold border-2 border-gold-pale">MJ</div><h4 class="text-[17px] text-navy mb-1">Mina Jha</h4><div class="text-[12px] text-gold tracking-wider uppercase mb-1">HOD</div><div class="text-[13px] text-gray-text font-thin">Faculty of Education</div></div><div class="text-center p-8 border border-gray-100 rounded hover:border-gold hover:shadow-xl transition-all" style="opacity: 1; transform: none;"><div class="w-16 h-16 rounded-full bg-gradient-to-br from-navy to-navy-light mx-auto mb-4 flex items-center justify-center font-serif text-xl text-gold border-2 border-gold-pale">PS</div><h4 class="text-[17px] text-navy mb-1">Prakash Shah</h4><div class="text-[12px] text-gold tracking-wider uppercase mb-1">Lecturer</div><div class="text-[13px] text-gray-text font-thin">Economics</div></div><div class="text-center p-8 border border-gray-100 rounded hover:border-gold hover:shadow-xl transition-all" style="opacity: 1; transform: none;"><div class="w-16 h-16 rounded-full bg-gradient-to-br from-navy to-navy-light mx-auto mb-4 flex items-center justify-center font-serif text-xl text-gold border-2 border-gold-pale">KY</div><h4 class="text-[17px] text-navy mb-1">Kavita Yadav</h4><div class="text-[12px] text-gold tracking-wider uppercase mb-1">Lecturer</div><div class="text-[13px] text-gray-text font-thin">English Literature</div></div><div class="text-center p-8 border border-gray-100 rounded hover:border-gold hover:shadow-xl transition-all" style="opacity: 1; transform: none;"><div class="w-16 h-16 rounded-full bg-gradient-to-br from-navy to-navy-light mx-auto mb-4 flex items-center justify-center font-serif text-xl text-gold border-2 border-gold-pale">NM</div><h4 class="text-[17px] text-navy mb-1">Nabin Mahato</h4><div class="text-[12px] text-gold tracking-wider uppercase mb-1">Lecturer</div><div class="text-[13px] text-gray-text font-thin">Mathematics</div></div><div class="text-center p-8 border border-gray-100 rounded hover:border-gold hover:shadow-xl transition-all" style="opacity: 1; transform: none;"><div class="w-16 h-16 rounded-full bg-gradient-to-br from-navy to-navy-light mx-auto mb-4 flex items-center justify-center font-serif text-xl text-gold border-2 border-gold-pale">AG</div><h4 class="text-[17px] text-navy mb-1">Anita Gautam</h4><div class="text-[12px] text-gold tracking-wider uppercase mb-1">Admin Officer</div><div class="text-[13px] text-gray-text font-thin">Administration</div></div></div></section><section id="news" class="py-24 px-[5%] bg-off-white"><div class="mb-12" style="opacity: 1; transform: none;"><div class="flex items-center gap-2.5 text-gold text-[11px] font-medium tracking-[0.15em] uppercase mb-2 before:content-[&#39;&#39;] before:w-7 before:h-0.5 before:bg-gold">Latest updates</div><h2 class="text-[clamp(30px,4vw,48px)] font-serif text-navy mb-4">News &amp; Notices</h2><p class="text-gray-text font-thin">Stay informed about campus events and important announcements.</p></div><div class="grid lg:grid-cols-3 gap-10"><div class="lg:col-span-2 bg-white border border-gray-100 rounded overflow-hidden shadow-sm" style="opacity: 1; transform: none;"><div class="h-[240px] bg-gradient-to-br from-navy to-navy-light flex items-center justify-center text-white/10 uppercase font-serif text-6xl"><svg xmlns="http://www.w3.org/2000/svg" width="80" height="80" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-newspaper" aria-hidden="true"><path d="M15 18h-5"></path><path d="M18 14h-8"></path><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-4 0v-9a2 2 0 0 1 2-2h2"></path><rect width="8" height="4" x="10" y="6" rx="1"></rect></svg></div><div class="p-8"><span class="inline-block bg-gold-pale text-gold px-3 py-1 rounded-sm text-[10px] tracking-widest uppercase font-bold mb-4">Announcement</span><h3 class="text-2xl font-serif text-navy leading-snug mb-3">Admission Open for Academic Year 2081/82 B.S.</h3><p class="text-gray-text text-sm font-thin leading-relaxed mb-6">Bardibas Janta Multiple Campus is pleased to announce that admissions are now open for the academic year 2081/82 B.S. for all three faculties — Arts, Management, and Education. Interested candidates are encouraged to visit the campus office.</p><div class="flex items-center gap-4 text-xs text-gray-mid pt-4 border-t border-gray-50"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-clock" aria-hidden="true"><path d="M12 6v6l4 2"></path><circle cx="12" cy="12" r="10"></circle></svg> Baisakh 2081 B.S. | Admin Office</div></div></div><div class="bg-white p-8 rounded-sm shadow-sm border border-gray-100 h-fit" style="opacity: 1; transform: none;"><h3 class="text-xl font-serif text-navy pb-3.5 border-b-2 border-navy mb-5">Notice Board</h3><div class="space-y-6"><div class="flex gap-3 group"><div class="w-1.5 h-1.5 rounded-full bg-gold mt-2 group-hover:scale-150 transition-transform"></div><div><h5 class="text-[14px] font-medium text-navy leading-tight mb-1 group-hover:text-gold transition-colors">Exam Schedule — Annual Exam 2080</h5><span class="text-[11px] text-gray-mid uppercase tracking-wide">Chaitra 2080 B.S.</span></div></div><div class="flex gap-3 group"><div class="w-1.5 h-1.5 rounded-full bg-gold mt-2 group-hover:scale-150 transition-transform"></div><div><h5 class="text-[14px] font-medium text-navy leading-tight mb-1 group-hover:text-gold transition-colors">Fee Submission Deadline Extended</h5><span class="text-[11px] text-gray-mid uppercase tracking-wide">Falgun 2080 B.S.</span></div></div><div class="flex gap-3 group"><div class="w-1.5 h-1.5 rounded-full bg-gold mt-2 group-hover:scale-150 transition-transform"></div><div><h5 class="text-[14px] font-medium text-navy leading-tight mb-1 group-hover:text-gold transition-colors">Merit Scholarship Result Out</h5><span class="text-[11px] text-gray-mid uppercase tracking-wide">Magh 2080 B.S.</span></div></div><div class="flex gap-3 group"><div class="w-1.5 h-1.5 rounded-full bg-gold mt-2 group-hover:scale-150 transition-transform"></div><div><h5 class="text-[14px] font-medium text-navy leading-tight mb-1 group-hover:text-gold transition-colors">Annual Sports Week Highlights</h5><span class="text-[11px] text-gray-mid uppercase tracking-wide">Magh 2080 B.S.</span></div></div><div class="flex gap-3 group"><div class="w-1.5 h-1.5 rounded-full bg-gold mt-2 group-hover:scale-150 transition-transform"></div><div><h5 class="text-[14px] font-medium text-navy leading-tight mb-1 group-hover:text-gold transition-colors">Library Hours Revision</h5><span class="text-[11px] text-gray-mid uppercase tracking-wide">Poush 2080 B.S.</span></div></div></div></div></div></section><section id="gallery" class="py-24 px-[5%] bg-white"><div class="mb-12" style="opacity: 1; transform: none;"><div class="flex items-center gap-2.5 text-gold text-[11px] font-medium tracking-[0.15em] uppercase mb-2 before:content-[&#39;&#39;] before:w-7 before:h-0.5 before:bg-gold">Campus life</div><h2 class="text-[clamp(30px,4vw,48px)] font-serif text-navy mb-4">Gallery</h2><p class="text-gray-text font-thin">A glimpse into life at Bardibas Janta Multiple Campus.</p></div><div class="flex gap-2 opacity-100 flex-wrap mb-10 overflow-x-auto pb-2 scrollbar-hide"><button class="px-5 py-1.5 rounded-sm border text-[13px] capitalize transition-all bg-navy border-navy text-white">all</button><button class="px-5 py-1.5 rounded-sm border text-[13px] capitalize transition-all border-gray-100 text-gray-text hover:border-navy">campus</button><button class="px-5 py-1.5 rounded-sm border text-[13px] capitalize transition-all border-gray-100 text-gray-text hover:border-navy">events</button><button class="px-5 py-1.5 rounded-sm border text-[13px] capitalize transition-all border-gray-100 text-gray-text hover:border-navy">sports</button><button class="px-5 py-1.5 rounded-sm border text-[13px] capitalize transition-all border-gray-100 text-gray-text hover:border-navy">graduation</button></div><div class="grid grid-cols-2 md:grid-cols-4 gap-4"><div class="aspect-square bg-gradient-to-br from-navy to-navy-light rounded-sm relative overflow-hidden group cursor-pointer" style="opacity: 1; transform: none;"><div class="absolute inset-0 flex items-center justify-center text-white/10"><svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-school" aria-hidden="true"><path d="M14 21v-3a2 2 0 0 0-4 0v3"></path><path d="M18 5v16"></path><path d="m4 6 7.106-3.79a2 2 0 0 1 1.788 0L20 6"></path><path d="m6 11-3.52 2.147a1 1 0 0 0-.48.854V19a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-5a1 1 0 0 0-.48-.853L18 11"></path><path d="M6 5v16"></path><circle cx="12" cy="9" r="2"></circle></svg></div><div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-navy/90 to-transparent p-4 pt-8 text-white/80 text-xs translate-y-full group-hover:translate-y-0 transition-transform">Main Building</div></div><div class="aspect-square bg-gradient-to-br from-navy to-navy-light rounded-sm relative overflow-hidden group cursor-pointer" style="opacity: 1; transform: none;"><div class="absolute inset-0 flex items-center justify-center text-white/10"><svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-users" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path><path d="M16 3.128a4 4 0 0 1 0 7.744"></path><path d="M22 21v-2a4 4 0 0 0-3-3.87"></path><circle cx="9" cy="7" r="4"></circle></svg></div><div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-navy/90 to-transparent p-4 pt-8 text-white/80 text-xs translate-y-full group-hover:translate-y-0 transition-transform">Fresher's Program</div></div><div class="aspect-square bg-gradient-to-br from-navy to-navy-light rounded-sm relative overflow-hidden group cursor-pointer" style="opacity: 1; transform: none;"><div class="absolute inset-0 flex items-center justify-center text-white/10"><svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-play" aria-hidden="true"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z"></path></svg></div><div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-navy/90 to-transparent p-4 pt-8 text-white/80 text-xs translate-y-full group-hover:translate-y-0 transition-transform">Sports Day</div></div><div class="aspect-square bg-gradient-to-br from-navy to-navy-light rounded-sm relative overflow-hidden group cursor-pointer" style="opacity: 1; transform: none;"><div class="absolute inset-0 flex items-center justify-center text-white/10"><svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-graduation-cap" aria-hidden="true"><path d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z"></path><path d="M22 10v6"></path><path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5"></path></svg></div><div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-navy/90 to-transparent p-4 pt-8 text-white/80 text-xs translate-y-full group-hover:translate-y-0 transition-transform">Convocation 2079</div></div><div class="aspect-square bg-gradient-to-br from-navy to-navy-light rounded-sm relative overflow-hidden group cursor-pointer" style="opacity: 1; transform: none;"><div class="absolute inset-0 flex items-center justify-center text-white/10"><svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-book-open" aria-hidden="true"><path d="M12 7v14"></path><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"></path></svg></div><div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-navy/90 to-transparent p-4 pt-8 text-white/80 text-xs translate-y-full group-hover:translate-y-0 transition-transform">Library</div></div><div class="aspect-square bg-gradient-to-br from-navy to-navy-light rounded-sm relative overflow-hidden group cursor-pointer" style="opacity: 1; transform: none;"><div class="absolute inset-0 flex items-center justify-center text-white/10"><svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-play" aria-hidden="true"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z"></path></svg></div><div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-navy/90 to-transparent p-4 pt-8 text-white/80 text-xs translate-y-full group-hover:translate-y-0 transition-transform">Cultural Program</div></div><div class="aspect-square bg-gradient-to-br from-navy to-navy-light rounded-sm relative overflow-hidden group cursor-pointer" style="opacity: 1; transform: none;"><div class="absolute inset-0 flex items-center justify-center text-white/10"><svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-school" aria-hidden="true"><path d="M14 21v-3a2 2 0 0 0-4 0v3"></path><path d="M18 5v16"></path><path d="m4 6 7.106-3.79a2 2 0 0 1 1.788 0L20 6"></path><path d="m6 11-3.52 2.147a1 1 0 0 0-.48.854V19a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-5a1 1 0 0 0-.48-.853L18 11"></path><path d="M6 5v16"></path><circle cx="12" cy="9" r="2"></circle></svg></div><div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-navy/90 to-transparent p-4 pt-8 text-white/80 text-xs translate-y-full group-hover:translate-y-0 transition-transform">Campus Grounds</div></div><div class="aspect-square bg-gradient-to-br from-navy to-navy-light rounded-sm relative overflow-hidden group cursor-pointer" style="opacity: 1; transform: none;"><div class="absolute inset-0 flex items-center justify-center text-white/10"><svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-play" aria-hidden="true"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z"></path></svg></div><div class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-navy/90 to-transparent p-4 pt-8 text-white/80 text-xs translate-y-full group-hover:translate-y-0 transition-transform">Cricket Match</div></div></div></section><section id="contact" class="py-24 px-[5%] bg-off-white"><div class="grid md:grid-cols-2 gap-16"><div class="space-y-10" style="opacity: 1; transform: none;"><div><div class="flex items-center gap-2.5 text-gold text-[11px] font-medium tracking-[0.15em] uppercase mb-2 before:content-[&#39;&#39;] before:w-7 before:h-0.5 before:bg-gold">Get in touch</div><h2 class="text-[clamp(30px,4vw,48px)] font-serif text-navy mb-4">Contact Us</h2><p class="text-gray-text font-thin">We're here to answer your questions about admissions and campus life.</p></div><div class="space-y-8"><div class="flex gap-4 items-start"><div class="w-11 h-11 bg-navy text-gold rounded flex items-center justify-center shrink-0"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-map-pin" aria-hidden="true"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"></path><circle cx="12" cy="10" r="3"></circle></svg></div><div><h5 class="text-[13px] text-gray-mid tracking-wide font-normal mb-1">Address</h5><p class="text-[15px]">Bardibas-14, Mahottari<br>Madhesh Pradesh, Nepal</p></div></div><div class="flex gap-4 items-start"><div class="w-11 h-11 bg-navy text-gold rounded flex items-center justify-center shrink-0"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-mail" aria-hidden="true"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"></path><rect x="2" y="4" width="20" height="16" rx="2"></rect></svg></div><div><h5 class="text-[13px] text-gray-mid tracking-wide font-normal mb-1">Email</h5><p class="text-[15px]"><a href="mailto:bjmc2064@gmail.com" class="hover:text-gold transition-colors">bjmc2064@gmail.com</a></p></div></div><div class="flex gap-4 items-start"><div class="w-11 h-11 bg-navy text-gold rounded flex items-center justify-center shrink-0"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-phone" aria-hidden="true"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"></path></svg></div><div><h5 class="text-[13px] text-gray-mid tracking-wide font-normal mb-1">Phone</h5><p class="text-[15px]"><a href="tel:044550636" class="hover:text-gold transition-colors">044-550636</a></p></div></div></div><div class="h-48 bg-navy-mid/10 rounded-lg border border-gray-100 flex items-center justify-center relative overflow-hidden"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-map-pin text-navy-mid mr-2" aria-hidden="true"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"></path><circle cx="12" cy="10" r="3"></circle></svg><span class="text-navy-mid font-medium text-sm">Find us in Bardibas, Mahottari</span><div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-8 h-8 bg-navy rounded-full rounded-bl-none rotate-45 flex items-center justify-center border-2 border-gold-pale"><div class="w-3 h-3 bg-gold rounded-full -rotate-45"></div></div></div></div><div class="bg-white p-10 rounded-lg shadow-sm border border-gray-100" style="opacity: 1; transform: none;"><h3 class="text-2xl font-serif text-navy mb-8">Send us a message</h3><form class="space-y-6"><div class="grid sm:grid-cols-2 gap-6"><div class="space-y-1.5 text-left"><label class="text-[13px] font-semibold text-gray-text">Full name</label><input required="" placeholder="John Doe" class="w-full px-4 py-2.5 border border-gray-100 rounded-sm outline-none focus:border-navy-mid transition-all" type="text"></div><div class="space-y-1.5 text-left"><label class="text-[13px] font-semibold text-gray-text">Email address</label><input required="" placeholder="example@mail.com" class="w-full px-4 py-2.5 border border-gray-100 rounded-sm outline-none focus:border-navy-mid transition-all" type="email"></div></div><div class="grid sm:grid-cols-2 gap-6"><div class="space-y-1.5 text-left"><label class="text-[13px] font-semibold text-gray-text">Phone number</label><input placeholder="+977..." class="w-full px-4 py-2.5 border border-gray-100 rounded-sm outline-none focus:border-navy-mid transition-all" type="tel"></div><div class="space-y-1.5 text-left"><label class="text-[13px] font-semibold text-gray-text">Subject</label><select class="w-full px-4 py-3 border border-gray-100 rounded-sm outline-none focus:border-navy-mid transition-all"><option>Admissions enquiry</option><option>Program information</option><option>Fee structure</option><option>Scholarship</option><option>Other</option></select></div></div><div class="space-y-1.5 text-left"><label class="text-[13px] font-semibold text-gray-text">Message</label><textarea rows="4" required="" placeholder="Detailed message..." class="w-full px-4 py-2.5 border border-gray-100 rounded-sm outline-none focus:border-navy-mid transition-all resize-none"></textarea></div><button type="submit" class="w-full py-3.5 rounded-sm text-sm font-semibold tracking-widest uppercase transition-all bg-navy hover:bg-navy-light text-white">Send Message</button></form></div></div></section><section id="portal" class="py-24 px-[5%] bg-navy text-white text-center"><div class="max-w-2xl mx-auto mb-16" style="opacity: 1; transform: none;"><div class="flex items-center justify-center gap-2.5 text-gold text-[11px] font-medium tracking-[0.15em] uppercase mb-2"><div class="w-7 h-0.5 bg-gold"></div> Students <div class="w-7 h-0.5 bg-gold"></div></div><h2 class="text-[clamp(30px,4vw,48px)] font-serif mb-4">Student Portal</h2><p class="text-white/60 font-thin">Access your academic records, results, and campus resources online.</p></div><div class="grid lg:grid-cols-2 gap-12 text-left max-w-5xl mx-auto"><div class="bg-white/5 border border-gold/30 p-10 rounded-lg backdrop-blur-sm self-start" style="opacity: 1; transform: none;"><h3 class="text-xl font-serif text-gold-light mb-8">Sign In to Dashboard</h3><div class="space-y-4"><input placeholder="Symbol Number / Student ID" class="w-full px-4 py-3.5 bg-white/10 border border-white/20 rounded-sm outline-none focus:border-gold transition-all text-white placeholder:text-white/30" type="text"><input placeholder="Password" class="w-full px-4 py-3.5 bg-white/10 border border-white/20 rounded-sm outline-none focus:border-gold transition-all text-white placeholder:text-white/30" type="password"><button class="w-full py-4 rounded-sm bg-gold text-navy font-bold text-sm tracking-widest uppercase hover:bg-gold-light transition-all shadow-xl">Login to Portal</button><div class="text-center pt-4 opacity-50 text-[13px] font-thin"><a href="https://ais-dev-ws47fpehuvwdp4u4fw5w6k-776632027810.asia-east1.run.app/#" class="text-gold hover:underline">Forgot password?</a> &nbsp;|&nbsp; <a href="https://ais-dev-ws47fpehuvwdp4u4fw5w6k-776632027810.asia-east1.run.app/#contact" class="hover:underline">Contact Admin</a></div></div></div><div class="flex flex-col gap-4"><a href="https://ais-dev-ws47fpehuvwdp4u4fw5w6k-776632027810.asia-east1.run.app/#" class="flex items-center gap-5 p-5 bg-white/5 border border-gold/15 rounded-sm hover:bg-gold/10 hover:border-gold/40 transition-all group no-underline"><div class="w-10 h-10 bg-gold/15 rounded flex items-center justify-center text-gold group-hover:scale-110 transition-transform"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-newspaper" aria-hidden="true"><path d="M15 18h-5"></path><path d="M18 14h-8"></path><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-4 0v-9a2 2 0 0 1 2-2h2"></path><rect width="8" height="4" x="10" y="6" rx="1"></rect></svg></div><span class="text-white/80 font-normal">Exam Results &amp; Mark Sheets</span></a><a href="https://ais-dev-ws47fpehuvwdp4u4fw5w6k-776632027810.asia-east1.run.app/#" class="flex items-center gap-5 p-5 bg-white/5 border border-gold/15 rounded-sm hover:bg-gold/10 hover:border-gold/40 transition-all group no-underline"><div class="w-10 h-10 bg-gold/15 rounded flex items-center justify-center text-gold group-hover:scale-110 transition-transform"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-circle-check" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="m9 12 2 2 4-4"></path></svg></div><span class="text-white/80 font-normal">Attendance Records</span></a><a href="https://ais-dev-ws47fpehuvwdp4u4fw5w6k-776632027810.asia-east1.run.app/#" class="flex items-center gap-5 p-5 bg-white/5 border border-gold/15 rounded-sm hover:bg-gold/10 hover:border-gold/40 transition-all group no-underline"><div class="w-10 h-10 bg-gold/15 rounded flex items-center justify-center text-gold group-hover:scale-110 transition-transform"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-layout-dashboard" aria-hidden="true"><rect width="7" height="9" x="3" y="3" rx="1"></rect><rect width="7" height="5" x="14" y="3" rx="1"></rect><rect width="7" height="9" x="14" y="12" rx="1"></rect><rect width="7" height="5" x="3" y="16" rx="1"></rect></svg></div><span class="text-white/80 font-normal">Online Fee Payment</span></a><a href="https://ais-dev-ws47fpehuvwdp4u4fw5w6k-776632027810.asia-east1.run.app/#" class="flex items-center gap-5 p-5 bg-white/5 border border-gold/15 rounded-sm hover:bg-gold/10 hover:border-gold/40 transition-all group no-underline"><div class="w-10 h-10 bg-gold/15 rounded flex items-center justify-center text-gold group-hover:scale-110 transition-transform"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-mail" aria-hidden="true"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"></path><rect x="2" y="4" width="20" height="16" rx="2"></rect></svg></div><span class="text-white/80 font-normal">Download Admit Card</span></a><a href="https://ais-dev-ws47fpehuvwdp4u4fw5w6k-776632027810.asia-east1.run.app/#" class="flex items-center gap-5 p-5 bg-white/5 border border-gold/15 rounded-sm hover:bg-gold/10 hover:border-gold/40 transition-all group no-underline"><div class="w-10 h-10 bg-gold/15 rounded flex items-center justify-center text-gold group-hover:scale-110 transition-transform"><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-book" aria-hidden="true"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H19a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H6.5a1 1 0 0 1 0-5H20"></path></svg></div><span class="text-white/80 font-normal">Library Management System</span></a></div></div></section><footer class="bg-[#060e1a] border-t-2 border-gold pt-16 pb-8 px-[5%]"><div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-12 mb-16"><div><div class="flex items-center gap-3 no-underline mb-6"><div class="w-10 h-10 rounded-full bg-gold flex items-center justify-center font-serif text-lg font-bold text-navy">BJ</div><div class="text-white font-serif text-lg font-semibold tracking-tight">Bardibas Janta Campus</div></div><p class="text-white/45 text-sm font-thin leading-relaxed">Committed to quality education and community development in Mahottari district since established in 2064 B.S.</p><div class="flex gap-2.5 mt-6"><a href="https://ais-dev-ws47fpehuvwdp4u4fw5w6k-776632027810.asia-east1.run.app/#" class="w-10 h-10 border border-white/10 rounded flex items-center justify-center text-white/50 hover:border-gold hover:text-gold transition-all"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-facebook" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path></svg></a><a href="https://ais-dev-ws47fpehuvwdp4u4fw5w6k-776632027810.asia-east1.run.app/#" class="w-10 h-10 border border-white/10 rounded flex items-center justify-center text-white/50 hover:border-gold hover:text-gold transition-all"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-youtube" aria-hidden="true"><path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17"></path><path d="m10 15 5-3-5-3z"></path></svg></a><a href="https://ais-dev-ws47fpehuvwdp4u4fw5w6k-776632027810.asia-east1.run.app/#" class="w-10 h-10 border border-white/10 rounded flex items-center justify-center text-white/50 hover:border-gold hover:text-gold transition-all"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-mail" aria-hidden="true"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"></path><rect x="2" y="4" width="20" height="16" rx="2"></rect></svg></a></div></div><div><h5 class="text-[11px] font-bold text-gold tracking-widest uppercase mb-6">Quick Links</h5><ul class="space-y-3"><li><a href="https://ais-dev-ws47fpehuvwdp4u4fw5w6k-776632027810.asia-east1.run.app/#about%20us" class="text-white/50 text-[13.5px] font-thin hover:text-gold-light transition-colors">About Us</a></li><li><a href="https://ais-dev-ws47fpehuvwdp4u4fw5w6k-776632027810.asia-east1.run.app/#programs" class="text-white/50 text-[13.5px] font-thin hover:text-gold-light transition-colors">Programs</a></li><li><a href="https://ais-dev-ws47fpehuvwdp4u4fw5w6k-776632027810.asia-east1.run.app/#admissions" class="text-white/50 text-[13.5px] font-thin hover:text-gold-light transition-colors">Admissions</a></li><li><a href="https://ais-dev-ws47fpehuvwdp4u4fw5w6k-776632027810.asia-east1.run.app/#faculty" class="text-white/50 text-[13.5px] font-thin hover:text-gold-light transition-colors">Faculty</a></li><li><a href="https://ais-dev-ws47fpehuvwdp4u4fw5w6k-776632027810.asia-east1.run.app/#gallery" class="text-white/50 text-[13.5px] font-thin hover:text-gold-light transition-colors">Gallery</a></li></ul></div><div><h5 class="text-[11px] font-bold text-gold tracking-widest uppercase mb-6">Academics</h5><ul class="space-y-3"><li><a href="https://ais-dev-ws47fpehuvwdp4u4fw5w6k-776632027810.asia-east1.run.app/#" class="text-white/50 text-[13.5px] font-thin hover:text-gold-light transition-colors">Faculty of Arts</a></li><li><a href="https://ais-dev-ws47fpehuvwdp4u4fw5w6k-776632027810.asia-east1.run.app/#" class="text-white/50 text-[13.5px] font-thin hover:text-gold-light transition-colors">Faculty of Management</a></li><li><a href="https://ais-dev-ws47fpehuvwdp4u4fw5w6k-776632027810.asia-east1.run.app/#" class="text-white/50 text-[13.5px] font-thin hover:text-gold-light transition-colors">Faculty of Education</a></li><li><a href="https://ais-dev-ws47fpehuvwdp4u4fw5w6k-776632027810.asia-east1.run.app/#" class="text-white/50 text-[13.5px] font-thin hover:text-gold-light transition-colors">Exam Notices</a></li><li><a href="https://ais-dev-ws47fpehuvwdp4u4fw5w6k-776632027810.asia-east1.run.app/#" class="text-white/50 text-[13.5px] font-thin hover:text-gold-light transition-colors">Results</a></li></ul></div><div><h5 class="text-[11px] font-bold text-gold tracking-widest uppercase mb-6">Contact</h5><ul class="space-y-3"><li><a href="tel:044550636" class="text-white/50 text-[13.5px] font-thin hover:text-gold-light transition-colors">044-550636</a></li><li><a href="mailto:bjmc2064@gmail.com" class="text-white/50 text-[13.5px] font-thin hover:text-gold-light transition-colors">bjmc2064@gmail.com</a></li><li class="text-white/50 text-[13.5px] font-thin">Bardibas-14, Mahottari</li><li class="text-white/50 text-[13.5px] font-thin">Madhesh Pradesh, Nepal</li></ul></div></div><div class="pt-8 border-t border-white/5 flex flex-col sm:flex-row justify-between items-center gap-4 text-white/30 text-[12.5px] font-thin"><span>© 2081 B.S. Bardibas Janta Multiple Campus. All rights reserved.</span><span class="flex items-center gap-2"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-school" aria-hidden="true"><path d="M14 21v-3a2 2 0 0 0-4 0v3"></path><path d="M18 5v16"></path><path d="m4 6 7.106-3.79a2 2 0 0 1 1.788 0L20 6"></path><path d="m6 11-3.52 2.147a1 1 0 0 0-.48.854V19a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-5a1 1 0 0 0-.48-.853L18 11"></path><path d="M6 5v16"></path><circle cx="12" cy="9" r="2"></circle></svg> Affiliated to Tribhuvan University</span></div></footer></div></div>
+    <script type="module" src="./main.tsx"></script>
+  
+
+
+</body></html>
